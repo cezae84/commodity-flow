@@ -1,0 +1,2245 @@
+{
+ "generated_at": "2026-12-05T01:57:54+00:00",
+ "reference_year": 2025,
+ "instruments": {
+  "brent": {
+   "instrument_id": "brent",
+   "commodity": "crude",
+   "name": "Brent crude",
+   "unit": "USD/bbl",
+   "cadence": "intraday",
+   "symbol": "BZ=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures (NYMEX Brent financial)",
+   "quote_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "value": 91.44,
+   "as_of": "2026-12-04T21:59:30+00:00",
+   "previous": 92.94,
+   "previous_as_of": "2026-12-03",
+   "change": -1.5,
+   "change_pct": -1.61,
+   "change_basis": "previous close",
+   "avg_reference": 68.1015,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     116.72
+    ],
+    [
+     "2026-10-26",
+     115.81
+    ],
+    [
+     "2026-10-27",
+     113.88
+    ],
+    [
+     "2026-10-28",
+     115.32
+    ],
+    [
+     "2026-10-29",
+     114.88
+    ],
+    [
+     "2026-10-30",
+     117.64
+    ],
+    [
+     "2026-11-02",
+     104.77
+    ],
+    [
+     "2026-11-03",
+     103.6
+    ],
+    [
+     "2026-11-04",
+     94.62
+    ],
+    [
+     "2026-11-05",
+     98.29
+    ],
+    [
+     "2026-11-06",
+     98.32
+    ],
+    [
+     "2026-11-09",
+     92.57
+    ],
+    [
+     "2026-11-10",
+     91.49
+    ],
+    [
+     "2026-11-11",
+     92.76
+    ],
+    [
+     "2026-11-12",
+     95.82
+    ],
+    [
+     "2026-11-13",
+     95.84
+    ],
+    [
+     "2026-11-16",
+     92.44
+    ],
+    [
+     "2026-11-17",
+     93.14
+    ],
+    [
+     "2026-11-18",
+     91.95
+    ],
+    [
+     "2026-11-19",
+     91.98
+    ],
+    [
+     "2026-11-20",
+     92.57
+    ],
+    [
+     "2026-11-23",
+     89.37
+    ],
+    [
+     "2026-11-24",
+     91.4
+    ],
+    [
+     "2026-11-25",
+     94.61
+    ],
+    [
+     "2026-11-27",
+     95.44
+    ],
+    [
+     "2026-11-30",
+     95.66
+    ],
+    [
+     "2026-12-01",
+     94.79
+    ],
+    [
+     "2026-12-02",
+     95.33
+    ],
+    [
+     "2026-12-03",
+     92.94
+    ],
+    [
+     "2026-12-04",
+     91.44
+    ]
+   ],
+   "contract": "Brent Crude Oil Last Day Financ",
+   "exchange": "NY Mercantile",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "wti": {
+   "instrument_id": "wti",
+   "commodity": "crude",
+   "name": "WTI crude",
+   "unit": "USD/bbl",
+   "cadence": "intraday",
+   "symbol": "CL=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/CL%3DF",
+   "value": 83.07,
+   "as_of": "2026-12-04T21:59:58+00:00",
+   "previous": 84.36,
+   "previous_as_of": "2026-12-03",
+   "change": -1.29,
+   "change_pct": -1.53,
+   "change_basis": "previous close",
+   "avg_reference": 64.7395,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     103.27
+    ],
+    [
+     "2026-10-26",
+     101.76
+    ],
+    [
+     "2026-10-27",
+     99.9
+    ],
+    [
+     "2026-10-28",
+     102.78
+    ],
+    [
+     "2026-10-29",
+     102.0
+    ],
+    [
+     "2026-10-30",
+     104.12
+    ],
+    [
+     "2026-11-02",
+     96.46
+    ],
+    [
+     "2026-11-03",
+     96.09
+    ],
+    [
+     "2026-11-04",
+     88.12
+    ],
+    [
+     "2026-11-05",
+     90.52
+    ],
+    [
+     "2026-11-06",
+     90.83
+    ],
+    [
+     "2026-11-09",
+     86.85
+    ],
+    [
+     "2026-11-10",
+     86.04
+    ],
+    [
+     "2026-11-11",
+     86.53
+    ],
+    [
+     "2026-11-12",
+     88.74
+    ],
+    [
+     "2026-11-13",
+     88.56
+    ],
+    [
+     "2026-11-16",
+     85.72
+    ],
+    [
+     "2026-11-17",
+     86.01
+    ],
+    [
+     "2026-11-18",
+     83.26
+    ],
+    [
+     "2026-11-19",
+     83.21
+    ],
+    [
+     "2026-11-20",
+     83.98
+    ],
+    [
+     "2026-11-23",
+     80.17
+    ],
+    [
+     "2026-11-24",
+     82.05
+    ],
+    [
+     "2026-11-25",
+     83.68
+    ],
+    [
+     "2026-11-27",
+     83.08
+    ],
+    [
+     "2026-11-30",
+     82.4
+    ],
+    [
+     "2026-12-01",
+     86.41
+    ],
+    [
+     "2026-12-02",
+     86.99
+    ],
+    [
+     "2026-12-03",
+     84.36
+    ],
+    [
+     "2026-12-04",
+     83.07
+    ]
+   ],
+   "contract": "Crude Oil Jan 27",
+   "exchange": "NY Mercantile",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "ulsd": {
+   "instrument_id": "ulsd",
+   "commodity": "products",
+   "name": "ULSD (heating oil)",
+   "unit": "USD/gal",
+   "cadence": "intraday",
+   "symbol": "HO=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures; US diesel benchmark",
+   "quote_url": "https://finance.yahoo.com/quote/HO%3DF",
+   "value": 3.456,
+   "as_of": "2026-12-04T21:59:55+00:00",
+   "previous": 3.5901,
+   "previous_as_of": "2026-12-03",
+   "change": -0.1341,
+   "change_pct": -3.74,
+   "change_basis": "previous close",
+   "avg_reference": 2.301,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     4.9842
+    ],
+    [
+     "2026-10-26",
+     4.912
+    ],
+    [
+     "2026-10-27",
+     4.7752
+    ],
+    [
+     "2026-10-28",
+     4.8152
+    ],
+    [
+     "2026-10-29",
+     4.736
+    ],
+    [
+     "2026-10-30",
+     4.7905
+    ],
+    [
+     "2026-11-02",
+     4.4216
+    ],
+    [
+     "2026-11-03",
+     4.5306
+    ],
+    [
+     "2026-11-04",
+     4.2055
+    ],
+    [
+     "2026-11-05",
+     4.3519
+    ],
+    [
+     "2026-11-06",
+     4.3317
+    ],
+    [
+     "2026-11-09",
+     4.2148
+    ],
+    [
+     "2026-11-10",
+     4.1309
+    ],
+    [
+     "2026-11-11",
+     4.2113
+    ],
+    [
+     "2026-11-12",
+     4.2865
+    ],
+    [
+     "2026-11-13",
+     4.2585
+    ],
+    [
+     "2026-11-16",
+     4.0818
+    ],
+    [
+     "2026-11-17",
+     4.0475
+    ],
+    [
+     "2026-11-18",
+     3.9723
+    ],
+    [
+     "2026-11-19",
+     3.9514
+    ],
+    [
+     "2026-11-20",
+     3.9216
+    ],
+    [
+     "2026-11-23",
+     3.6975
+    ],
+    [
+     "2026-11-24",
+     3.703
+    ],
+    [
+     "2026-11-25",
+     3.7025
+    ],
+    [
+     "2026-11-27",
+     3.7145
+    ],
+    [
+     "2026-11-30",
+     3.6458
+    ],
+    [
+     "2026-12-01",
+     3.7557
+    ],
+    [
+     "2026-12-02",
+     3.7633
+    ],
+    [
+     "2026-12-03",
+     3.5901
+    ],
+    [
+     "2026-12-04",
+     3.456
+    ]
+   ],
+   "contract": "Heating Oil Jan 27",
+   "exchange": "NY Mercantile",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "rbob": {
+   "instrument_id": "rbob",
+   "commodity": "products",
+   "name": "RBOB gasoline",
+   "unit": "USD/gal",
+   "cadence": "intraday",
+   "symbol": "RB=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/RB%3DF",
+   "value": 2.4588,
+   "as_of": "2026-12-04T22:00:00+00:00",
+   "previous": 2.5128,
+   "previous_as_of": "2026-12-03",
+   "change": -0.054,
+   "change_pct": -2.15,
+   "change_basis": "previous close",
+   "avg_reference": 2.038,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     3.2116
+    ],
+    [
+     "2026-10-26",
+     3.2185
+    ],
+    [
+     "2026-10-27",
+     3.1376
+    ],
+    [
+     "2026-10-28",
+     3.1734
+    ],
+    [
+     "2026-10-29",
+     3.185
+    ],
+    [
+     "2026-10-30",
+     3.312
+    ],
+    [
+     "2026-11-02",
+     2.9001
+    ],
+    [
+     "2026-11-03",
+     2.9355
+    ],
+    [
+     "2026-11-04",
+     2.7286
+    ],
+    [
+     "2026-11-05",
+     2.7634
+    ],
+    [
+     "2026-11-06",
+     2.7767
+    ],
+    [
+     "2026-11-09",
+     2.6509
+    ],
+    [
+     "2026-11-10",
+     2.6088
+    ],
+    [
+     "2026-11-11",
+     2.6075
+    ],
+    [
+     "2026-11-12",
+     2.6708
+    ],
+    [
+     "2026-11-13",
+     2.6214
+    ],
+    [
+     "2026-11-16",
+     2.5379
+    ],
+    [
+     "2026-11-17",
+     2.5349
+    ],
+    [
+     "2026-11-18",
+     2.4819
+    ],
+    [
+     "2026-11-19",
+     2.4951
+    ],
+    [
+     "2026-11-20",
+     2.5027
+    ],
+    [
+     "2026-11-23",
+     2.4054
+    ],
+    [
+     "2026-11-24",
+     2.4543
+    ],
+    [
+     "2026-11-25",
+     2.4423
+    ],
+    [
+     "2026-11-27",
+     2.4439
+    ],
+    [
+     "2026-11-30",
+     2.4342
+    ],
+    [
+     "2026-12-01",
+     2.5338
+    ],
+    [
+     "2026-12-02",
+     2.5749
+    ],
+    [
+     "2026-12-03",
+     2.5128
+    ],
+    [
+     "2026-12-04",
+     2.4588
+    ]
+   ],
+   "contract": "RBOB Gasoline Jan 27",
+   "exchange": "NY Mercantile",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "henry-hub": {
+   "instrument_id": "henry-hub",
+   "commodity": "lng",
+   "name": "Henry Hub natural gas",
+   "unit": "USD/MMBtu",
+   "cadence": "intraday",
+   "symbol": "NG=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures; US LNG feedgas benchmark",
+   "quote_url": "https://finance.yahoo.com/quote/NG%3DF",
+   "value": 3.553,
+   "as_of": "2026-12-04T21:59:57+00:00",
+   "previous": 3.659,
+   "previous_as_of": "2026-12-03",
+   "change": -0.106,
+   "change_pct": -2.9,
+   "change_basis": "previous close",
+   "avg_reference": 3.6198,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     2.64
+    ],
+    [
+     "2026-10-26",
+     2.602
+    ],
+    [
+     "2026-10-27",
+     2.697
+    ],
+    [
+     "2026-10-28",
+     2.817
+    ],
+    [
+     "2026-10-29",
+     2.952
+    ],
+    [
+     "2026-10-30",
+     2.898
+    ],
+    [
+     "2026-11-02",
+     2.856
+    ],
+    [
+     "2026-11-03",
+     2.895
+    ],
+    [
+     "2026-11-04",
+     2.959
+    ],
+    [
+     "2026-11-05",
+     2.947
+    ],
+    [
+     "2026-11-06",
+     2.998
+    ],
+    [
+     "2026-11-09",
+     3.218
+    ],
+    [
+     "2026-11-10",
+     3.296
+    ],
+    [
+     "2026-11-11",
+     3.215
+    ],
+    [
+     "2026-11-12",
+     3.34
+    ],
+    [
+     "2026-11-13",
+     3.23
+    ],
+    [
+     "2026-11-16",
+     3.122
+    ],
+    [
+     "2026-11-17",
+     3.208
+    ],
+    [
+     "2026-11-18",
+     3.372
+    ],
+    [
+     "2026-11-19",
+     3.268
+    ],
+    [
+     "2026-11-20",
+     3.411
+    ],
+    [
+     "2026-11-23",
+     3.184
+    ],
+    [
+     "2026-11-24",
+     3.323
+    ],
+    [
+     "2026-11-25",
+     3.269
+    ],
+    [
+     "2026-11-27",
+     3.491
+    ],
+    [
+     "2026-11-30",
+     3.383
+    ],
+    [
+     "2026-12-01",
+     3.485
+    ],
+    [
+     "2026-12-02",
+     3.552
+    ],
+    [
+     "2026-12-03",
+     3.659
+    ],
+    [
+     "2026-12-04",
+     3.553
+    ]
+   ],
+   "contract": "Natural Gas Jan 27",
+   "exchange": "NY Mercantile",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "ttf": {
+   "instrument_id": "ttf",
+   "commodity": "lng",
+   "name": "Dutch TTF natural gas",
+   "unit": "EUR/MWh",
+   "cadence": "intraday",
+   "symbol": "TTF=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures; European gas benchmark",
+   "quote_url": "https://finance.yahoo.com/quote/TTF%3DF",
+   "value": 80.88,
+   "as_of": "2026-12-04T16:50:45+00:00",
+   "previous": 81.45,
+   "previous_as_of": "2026-12-03",
+   "change": -0.57,
+   "change_pct": -0.7,
+   "change_basis": "previous close",
+   "avg_reference": 36.2327,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     93.853
+    ],
+    [
+     "2026-10-26",
+     96.681
+    ],
+    [
+     "2026-10-27",
+     96.061
+    ],
+    [
+     "2026-10-28",
+     100.72
+    ],
+    [
+     "2026-10-29",
+     98.588
+    ],
+    [
+     "2026-10-30",
+     103.944
+    ],
+    [
+     "2026-11-02",
+     94.861
+    ],
+    [
+     "2026-11-03",
+     91.602
+    ],
+    [
+     "2026-11-04",
+     88.082
+    ],
+    [
+     "2026-11-05",
+     90.679
+    ],
+    [
+     "2026-11-06",
+     85.588
+    ],
+    [
+     "2026-11-09",
+     82.499
+    ],
+    [
+     "2026-11-10",
+     84.732
+    ],
+    [
+     "2026-11-11",
+     86.652
+    ],
+    [
+     "2026-11-12",
+     92.259
+    ],
+    [
+     "2026-11-13",
+     90.952
+    ],
+    [
+     "2026-11-16",
+     84.749
+    ],
+    [
+     "2026-11-17",
+     85.4
+    ],
+    [
+     "2026-11-18",
+     80.848
+    ],
+    [
+     "2026-11-19",
+     84.456
+    ],
+    [
+     "2026-11-20",
+     88.451
+    ],
+    [
+     "2026-11-23",
+     89.736
+    ],
+    [
+     "2026-11-24",
+     91.669
+    ],
+    [
+     "2026-11-25",
+     87.303
+    ],
+    [
+     "2026-11-27",
+     83.196
+    ],
+    [
+     "2026-11-30",
+     85.831
+    ],
+    [
+     "2026-12-01",
+     83.737
+    ],
+    [
+     "2026-12-02",
+     87.529
+    ],
+    [
+     "2026-12-03",
+     81.45
+    ],
+    [
+     "2026-12-04",
+     80.88
+    ]
+   ],
+   "contract": "Dutch TTF Natural Gas Calendar ",
+   "exchange": "NY Mercantile",
+   "currency": "EUR",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "japan-lng": {
+   "instrument_id": "japan-lng",
+   "commodity": "lng",
+   "name": "Japan LNG import price",
+   "unit": "USD/MMBtu",
+   "cadence": "monthly",
+   "symbol": "PNGASJPUSDM",
+   "source": "fred",
+   "source_label": "IMF Primary Commodity Prices via FRED",
+   "notice": "Monthly average price",
+   "note": "IMF Primary Commodity Prices via FRED",
+   "quote_url": "https://fred.stlouisfed.org/series/PNGASJPUSDM",
+   "value": 28.98,
+   "as_of": "2026-10-01",
+   "period": "2026-10",
+   "previous": 26.637,
+   "previous_as_of": "2026-09-01",
+   "change": 2.343,
+   "change_pct": 8.8,
+   "change_basis": "previous month",
+   "avg_reference": 12.0877,
+   "reference_points": 12,
+   "spark": [
+    [
+     "2025-11-01",
+     11.067
+    ],
+    [
+     "2025-12-01",
+     9.91
+    ],
+    [
+     "2026-01-01",
+     10.435
+    ],
+    [
+     "2026-02-01",
+     10.752
+    ],
+    [
+     "2026-03-01",
+     20.812
+    ],
+    [
+     "2026-04-01",
+     16.569
+    ],
+    [
+     "2026-05-01",
+     18.101
+    ],
+    [
+     "2026-06-01",
+     17.189
+    ],
+    [
+     "2026-07-01",
+     19.562
+    ],
+    [
+     "2026-08-01",
+     22.038
+    ],
+    [
+     "2026-09-01",
+     26.637
+    ],
+    [
+     "2026-10-01",
+     28.98
+    ]
+   ],
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "soybeans": {
+   "instrument_id": "soybeans",
+   "commodity": "grain",
+   "name": "Soybeans",
+   "unit": "US cents/bu",
+   "cadence": "intraday",
+   "symbol": "ZS=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/ZS%3DF",
+   "value": 1258.0,
+   "as_of": "2026-12-04T19:19:59+00:00",
+   "previous": 1262.0,
+   "previous_as_of": "2026-12-03",
+   "change": -4.0,
+   "change_pct": -0.32,
+   "change_basis": "previous close",
+   "avg_reference": 1038.738,
+   "reference_points": 251,
+   "spark": [
+    [
+     "2026-10-23",
+     1256.5
+    ],
+    [
+     "2026-10-26",
+     1241.25
+    ],
+    [
+     "2026-10-27",
+     1229.25
+    ],
+    [
+     "2026-10-28",
+     1224.5
+    ],
+    [
+     "2026-10-29",
+     1219.75
+    ],
+    [
+     "2026-10-30",
+     1222.25
+    ],
+    [
+     "2026-11-02",
+     1204.75
+    ],
+    [
+     "2026-11-03",
+     1203.0
+    ],
+    [
+     "2026-11-04",
+     1193.25
+    ],
+    [
+     "2026-11-05",
+     1181.0
+    ],
+    [
+     "2026-11-06",
+     1189.0
+    ],
+    [
+     "2026-11-09",
+     1182.25
+    ],
+    [
+     "2026-11-10",
+     1224.5
+    ],
+    [
+     "2026-11-11",
+     1229.0
+    ],
+    [
+     "2026-11-12",
+     1227.0
+    ],
+    [
+     "2026-11-13",
+     1243.0
+    ],
+    [
+     "2026-11-16",
+     1229.0
+    ],
+    [
+     "2026-11-17",
+     1225.5
+    ],
+    [
+     "2026-11-18",
+     1216.75
+    ],
+    [
+     "2026-11-19",
+     1207.5
+    ],
+    [
+     "2026-11-20",
+     1220.75
+    ],
+    [
+     "2026-11-23",
+     1228.75
+    ],
+    [
+     "2026-11-24",
+     1234.0
+    ],
+    [
+     "2026-11-25",
+     1244.0
+    ],
+    [
+     "2026-11-27",
+     1266.25
+    ],
+    [
+     "2026-11-30",
+     1261.0
+    ],
+    [
+     "2026-12-01",
+     1271.0
+    ],
+    [
+     "2026-12-02",
+     1273.25
+    ],
+    [
+     "2026-12-03",
+     1262.0
+    ],
+    [
+     "2026-12-04",
+     1258.0
+    ]
+   ],
+   "contract": "Soybean Futures,Jan-2027",
+   "exchange": "CBOT",
+   "currency": "USX",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "corn": {
+   "instrument_id": "corn",
+   "commodity": "grain",
+   "name": "Corn",
+   "unit": "US cents/bu",
+   "cadence": "intraday",
+   "symbol": "ZC=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/ZC%3DF",
+   "value": 460.0,
+   "as_of": "2026-12-04T19:19:59+00:00",
+   "previous": 450.0,
+   "previous_as_of": "2026-12-03",
+   "change": 10.0,
+   "change_pct": 2.22,
+   "change_basis": "previous close",
+   "avg_reference": 438.3187,
+   "reference_points": 251,
+   "spark": [
+    [
+     "2026-10-23",
+     456.0
+    ],
+    [
+     "2026-10-26",
+     455.0
+    ],
+    [
+     "2026-10-27",
+     448.75
+    ],
+    [
+     "2026-10-28",
+     451.75
+    ],
+    [
+     "2026-10-29",
+     451.25
+    ],
+    [
+     "2026-10-30",
+     447.75
+    ],
+    [
+     "2026-11-02",
+     448.25
+    ],
+    [
+     "2026-11-03",
+     442.5
+    ],
+    [
+     "2026-11-04",
+     444.25
+    ],
+    [
+     "2026-11-05",
+     440.0
+    ],
+    [
+     "2026-11-06",
+     441.5
+    ],
+    [
+     "2026-11-09",
+     439.25
+    ],
+    [
+     "2026-11-10",
+     449.0
+    ],
+    [
+     "2026-11-11",
+     448.0
+    ],
+    [
+     "2026-11-12",
+     442.5
+    ],
+    [
+     "2026-11-13",
+     445.5
+    ],
+    [
+     "2026-11-16",
+     448.75
+    ],
+    [
+     "2026-11-17",
+     446.75
+    ],
+    [
+     "2026-11-18",
+     435.5
+    ],
+    [
+     "2026-11-19",
+     439.0
+    ],
+    [
+     "2026-11-20",
+     434.5
+    ],
+    [
+     "2026-11-23",
+     434.25
+    ],
+    [
+     "2026-11-24",
+     434.0
+    ],
+    [
+     "2026-11-25",
+     439.75
+    ],
+    [
+     "2026-11-27",
+     446.75
+    ],
+    [
+     "2026-11-30",
+     440.5
+    ],
+    [
+     "2026-12-01",
+     446.0
+    ],
+    [
+     "2026-12-02",
+     449.0
+    ],
+    [
+     "2026-12-03",
+     450.0
+    ],
+    [
+     "2026-12-04",
+     460.0
+    ]
+   ],
+   "contract": "Corn Futures,Mar-2027",
+   "exchange": "CBOT",
+   "currency": "USX",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "wheat": {
+   "instrument_id": "wheat",
+   "commodity": "grain",
+   "name": "SRW wheat",
+   "unit": "US cents/bu",
+   "cadence": "intraday",
+   "symbol": "ZW=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures (Chicago soft red winter)",
+   "quote_url": "https://finance.yahoo.com/quote/ZW%3DF",
+   "value": 583.0,
+   "as_of": "2026-12-04T19:19:58+00:00",
+   "previous": 561.5,
+   "previous_as_of": "2026-12-03",
+   "change": 21.5,
+   "change_pct": 3.83,
+   "change_basis": "previous close",
+   "avg_reference": 532.6424,
+   "reference_points": 251,
+   "spark": [
+    [
+     "2026-10-23",
+     625.0
+    ],
+    [
+     "2026-10-26",
+     616.0
+    ],
+    [
+     "2026-10-27",
+     610.25
+    ],
+    [
+     "2026-10-28",
+     599.0
+    ],
+    [
+     "2026-10-29",
+     603.75
+    ],
+    [
+     "2026-10-30",
+     603.5
+    ],
+    [
+     "2026-11-02",
+     606.5
+    ],
+    [
+     "2026-11-03",
+     599.75
+    ],
+    [
+     "2026-11-04",
+     598.5
+    ],
+    [
+     "2026-11-05",
+     599.25
+    ],
+    [
+     "2026-11-06",
+     591.25
+    ],
+    [
+     "2026-11-09",
+     588.0
+    ],
+    [
+     "2026-11-10",
+     592.75
+    ],
+    [
+     "2026-11-11",
+     599.5
+    ],
+    [
+     "2026-11-12",
+     584.25
+    ],
+    [
+     "2026-11-13",
+     593.25
+    ],
+    [
+     "2026-11-16",
+     587.0
+    ],
+    [
+     "2026-11-17",
+     595.25
+    ],
+    [
+     "2026-11-18",
+     570.0
+    ],
+    [
+     "2026-11-19",
+     578.25
+    ],
+    [
+     "2026-11-20",
+     574.25
+    ],
+    [
+     "2026-11-23",
+     577.0
+    ],
+    [
+     "2026-11-24",
+     569.75
+    ],
+    [
+     "2026-11-25",
+     565.5
+    ],
+    [
+     "2026-11-27",
+     566.5
+    ],
+    [
+     "2026-11-30",
+     560.5
+    ],
+    [
+     "2026-12-01",
+     564.5
+    ],
+    [
+     "2026-12-02",
+     564.5
+    ],
+    [
+     "2026-12-03",
+     561.5
+    ],
+    [
+     "2026-12-04",
+     583.0
+    ]
+   ],
+   "contract": "Chicago SRW Wheat Futures,Mar-2",
+   "exchange": "CBOT",
+   "currency": "USX",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "soymeal": {
+   "instrument_id": "soymeal",
+   "commodity": "grain",
+   "name": "Soybean meal",
+   "unit": "USD/short ton",
+   "cadence": "intraday",
+   "symbol": "ZM=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/ZM%3DF",
+   "value": 349.8,
+   "as_of": "2026-12-04T19:19:56+00:00",
+   "previous": 358.0,
+   "previous_as_of": "2026-12-03",
+   "change": -8.2,
+   "change_pct": -2.29,
+   "change_basis": "previous close",
+   "avg_reference": 291.3446,
+   "reference_points": 251,
+   "spark": [
+    [
+     "2026-10-23",
+     346.1
+    ],
+    [
+     "2026-10-26",
+     340.2
+    ],
+    [
+     "2026-10-27",
+     334.6
+    ],
+    [
+     "2026-10-28",
+     335.7
+    ],
+    [
+     "2026-10-29",
+     329.3
+    ],
+    [
+     "2026-10-30",
+     324.6
+    ],
+    [
+     "2026-11-02",
+     319.6
+    ],
+    [
+     "2026-11-03",
+     318.0
+    ],
+    [
+     "2026-11-04",
+     318.6
+    ],
+    [
+     "2026-11-05",
+     317.2
+    ],
+    [
+     "2026-11-06",
+     319.2
+    ],
+    [
+     "2026-11-09",
+     320.7
+    ],
+    [
+     "2026-11-10",
+     326.5
+    ],
+    [
+     "2026-11-11",
+     329.7
+    ],
+    [
+     "2026-11-12",
+     325.4
+    ],
+    [
+     "2026-11-13",
+     329.8
+    ],
+    [
+     "2026-11-16",
+     334.6
+    ],
+    [
+     "2026-11-17",
+     335.2
+    ],
+    [
+     "2026-11-18",
+     335.9
+    ],
+    [
+     "2026-11-19",
+     332.3
+    ],
+    [
+     "2026-11-20",
+     341.0
+    ],
+    [
+     "2026-11-23",
+     345.7
+    ],
+    [
+     "2026-11-24",
+     353.0
+    ],
+    [
+     "2026-11-25",
+     361.6
+    ],
+    [
+     "2026-11-27",
+     366.3
+    ],
+    [
+     "2026-11-30",
+     364.6
+    ],
+    [
+     "2026-12-01",
+     367.5
+    ],
+    [
+     "2026-12-02",
+     365.8
+    ],
+    [
+     "2026-12-03",
+     358.0
+    ],
+    [
+     "2026-12-04",
+     349.8
+    ]
+   ],
+   "contract": "Soybean Meal Futures,Jan-2027",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "copper": {
+   "instrument_id": "copper",
+   "commodity": "metals",
+   "name": "Copper",
+   "unit": "USD/lb",
+   "cadence": "intraday",
+   "symbol": "HG=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/HG%3DF",
+   "value": 5.6765,
+   "as_of": "2026-12-04T21:59:41+00:00",
+   "previous": 5.618,
+   "previous_as_of": "2026-12-03",
+   "change": 0.0585,
+   "change_pct": 1.04,
+   "change_basis": "previous close",
+   "avg_reference": 4.8248,
+   "reference_points": 252,
+   "spark": [
+    [
+     "2026-10-23",
+     6.476
+    ],
+    [
+     "2026-10-26",
+     6.508
+    ],
+    [
+     "2026-10-27",
+     6.622
+    ],
+    [
+     "2026-10-28",
+     6.6415
+    ],
+    [
+     "2026-10-29",
+     6.581
+    ],
+    [
+     "2026-10-30",
+     6.4585
+    ],
+    [
+     "2026-11-02",
+     6.5435
+    ],
+    [
+     "2026-11-03",
+     6.3785
+    ],
+    [
+     "2026-11-04",
+     6.403
+    ],
+    [
+     "2026-11-05",
+     6.249
+    ],
+    [
+     "2026-11-06",
+     6.218
+    ],
+    [
+     "2026-11-09",
+     6.3285
+    ],
+    [
+     "2026-11-10",
+     6.2195
+    ],
+    [
+     "2026-11-11",
+     6.2745
+    ],
+    [
+     "2026-11-12",
+     6.1825
+    ],
+    [
+     "2026-11-13",
+     6.0795
+    ],
+    [
+     "2026-11-16",
+     5.9975
+    ],
+    [
+     "2026-11-17",
+     5.976
+    ],
+    [
+     "2026-11-18",
+     5.6595
+    ],
+    [
+     "2026-11-19",
+     5.625
+    ],
+    [
+     "2026-11-20",
+     5.477
+    ],
+    [
+     "2026-11-23",
+     5.627
+    ],
+    [
+     "2026-11-24",
+     5.3625
+    ],
+    [
+     "2026-11-25",
+     5.3325
+    ],
+    [
+     "2026-11-27",
+     5.517
+    ],
+    [
+     "2026-11-30",
+     5.462
+    ],
+    [
+     "2026-12-01",
+     5.504
+    ],
+    [
+     "2026-12-02",
+     5.589
+    ],
+    [
+     "2026-12-03",
+     5.618
+    ],
+    [
+     "2026-12-04",
+     5.6765
+    ]
+   ],
+   "contract": "Copper Mar 27",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "aluminium": {
+   "instrument_id": "aluminium",
+   "commodity": "metals",
+   "name": "Aluminium",
+   "unit": "USD/t",
+   "cadence": "intraday",
+   "symbol": "ALI=F",
+   "source": "yahoo",
+   "source_label": "Yahoo Finance",
+   "notice": "Delayed, indicative front-month futures price",
+   "note": "Front-month futures",
+   "quote_url": "https://finance.yahoo.com/quote/ALI%3DF",
+   "value": 2880.75,
+   "as_of": "2026-12-04T21:49:59+00:00",
+   "previous": 2933.5,
+   "previous_as_of": "2026-12-03",
+   "change": -52.75,
+   "change_pct": -1.8,
+   "change_basis": "previous close",
+   "avg_reference": 2561.1345,
+   "reference_points": 251,
+   "spark": [
+    [
+     "2026-10-23",
+     3268.5
+    ],
+    [
+     "2026-10-26",
+     3222.0
+    ],
+    [
+     "2026-10-27",
+     3285.25
+    ],
+    [
+     "2026-10-28",
+     3278.0
+    ],
+    [
+     "2026-10-29",
+     3332.25
+    ],
+    [
+     "2026-10-30",
+     3310.5
+    ],
+    [
+     "2026-11-02",
+     3314.75
+    ],
+    [
+     "2026-11-03",
+     3235.25
+    ],
+    [
+     "2026-11-04",
+     3253.75
+    ],
+    [
+     "2026-11-05",
+     3209.75
+    ],
+    [
+     "2026-11-06",
+     3236.25
+    ],
+    [
+     "2026-11-09",
+     3230.25
+    ],
+    [
+     "2026-11-10",
+     3175.25
+    ],
+    [
+     "2026-11-11",
+     3228.0
+    ],
+    [
+     "2026-11-12",
+     3160.25
+    ],
+    [
+     "2026-11-13",
+     3133.25
+    ],
+    [
+     "2026-11-16",
+     3124.5
+    ],
+    [
+     "2026-11-17",
+     3040.75
+    ],
+    [
+     "2026-11-18",
+     2919.0
+    ],
+    [
+     "2026-11-19",
+     2839.5
+    ],
+    [
+     "2026-11-20",
+     2860.0
+    ],
+    [
+     "2026-11-23",
+     2897.5
+    ],
+    [
+     "2026-11-24",
+     2872.5
+    ],
+    [
+     "2026-11-25",
+     2822.75
+    ],
+    [
+     "2026-11-27",
+     2822.25
+    ],
+    [
+     "2026-11-30",
+     2826.75
+    ],
+    [
+     "2026-12-01",
+     2856.0
+    ],
+    [
+     "2026-12-02",
+     2871.25
+    ],
+    [
+     "2026-12-03",
+     2933.5
+    ],
+    [
+     "2026-12-04",
+     2880.75
+    ]
+   ],
+   "contract": "Aluminum Futures,Feb-2027",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "nickel": {
+   "instrument_id": "nickel",
+   "commodity": "metals",
+   "name": "Nickel",
+   "unit": "USD/t",
+   "cadence": "monthly",
+   "symbol": "PNICKUSDM",
+   "source": "fred",
+   "source_label": "IMF Primary Commodity Prices via FRED",
+   "notice": "Monthly average price",
+   "note": "IMF Primary Commodity Prices via FRED",
+   "quote_url": "https://fred.stlouisfed.org/series/PNICKUSDM",
+   "value": 15436.3191,
+   "as_of": "2026-10-01",
+   "period": "2026-10",
+   "previous": 16297.1914,
+   "previous_as_of": "2026-09-01",
+   "change": -860.8723,
+   "change_pct": -5.28,
+   "change_basis": "previous month",
+   "avg_reference": 15161.3316,
+   "reference_points": 12,
+   "spark": [
+    [
+     "2025-11-01",
+     14670.7685
+    ],
+    [
+     "2025-12-01",
+     14879.03
+    ],
+    [
+     "2026-01-01",
+     17710.8636
+    ],
+    [
+     "2026-02-01",
+     17173.1035
+    ],
+    [
+     "2026-03-01",
+     17076.2927
+    ],
+    [
+     "2026-04-01",
+     17864.9164
+    ],
+    [
+     "2026-05-01",
+     18792.7486
+    ],
+    [
+     "2026-06-01",
+     17588.2855
+    ],
+    [
+     "2026-07-01",
+     16632.3614
+    ],
+    [
+     "2026-08-01",
+     16748.1819
+    ],
+    [
+     "2026-09-01",
+     16297.1914
+    ],
+    [
+     "2026-10-01",
+     15436.3191
+    ]
+   ],
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "zinc": {
+   "instrument_id": "zinc",
+   "commodity": "metals",
+   "name": "Zinc",
+   "unit": "USD/t",
+   "cadence": "monthly",
+   "symbol": "PZINCUSDM",
+   "source": "fred",
+   "source_label": "IMF Primary Commodity Prices via FRED",
+   "notice": "Monthly average price",
+   "note": "IMF Primary Commodity Prices via FRED",
+   "quote_url": "https://fred.stlouisfed.org/series/PZINCUSDM",
+   "value": 3817.5968,
+   "as_of": "2026-10-01",
+   "period": "2026-10",
+   "previous": 4015.7636,
+   "previous_as_of": "2026-09-01",
+   "change": -198.1668,
+   "change_pct": -4.93,
+   "change_basis": "previous month",
+   "avg_reference": 2866.5985,
+   "reference_points": 12,
+   "spark": [
+    [
+     "2025-11-01",
+     3176.8435
+    ],
+    [
+     "2025-12-01",
+     3162.175
+    ],
+    [
+     "2026-01-01",
+     3206.7332
+    ],
+    [
+     "2026-02-01",
+     3323.7125
+    ],
+    [
+     "2026-03-01",
+     3182.2609
+    ],
+    [
+     "2026-04-01",
+     3354.6155
+    ],
+    [
+     "2026-05-01",
+     3477.6443
+    ],
+    [
+     "2026-06-01",
+     3538.7427
+    ],
+    [
+     "2026-07-01",
+     3593.775
+    ],
+    [
+     "2026-08-01",
+     3884.5262
+    ],
+    [
+     "2026-09-01",
+     4015.7636
+    ],
+    [
+     "2026-10-01",
+     3817.5968
+    ]
+   ],
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "tin": {
+   "instrument_id": "tin",
+   "commodity": "metals",
+   "name": "Tin",
+   "unit": "USD/t",
+   "cadence": "monthly",
+   "symbol": "PTINUSDM",
+   "source": "fred",
+   "source_label": "IMF Primary Commodity Prices via FRED",
+   "notice": "Monthly average price",
+   "note": "IMF Primary Commodity Prices via FRED",
+   "quote_url": "https://fred.stlouisfed.org/series/PTINUSDM",
+   "value": 51696.3059,
+   "as_of": "2026-10-01",
+   "period": "2026-10",
+   "previous": 53714.3955,
+   "previous_as_of": "2026-09-01",
+   "change": -2018.0895,
+   "change_pct": -3.76,
+   "change_basis": "previous month",
+   "avg_reference": 34058.3242,
+   "reference_points": 12,
+   "spark": [
+    [
+     "2025-11-01",
+     36963.2215
+    ],
+    [
+     "2025-12-01",
+     41402.9091
+    ],
+    [
+     "2026-01-01",
+     49133.7823
+    ],
+    [
+     "2026-02-01",
+     48694.3375
+    ],
+    [
+     "2026-03-01",
+     47323.6818
+    ],
+    [
+     "2026-04-01",
+     48566.2614
+    ],
+    [
+     "2026-05-01",
+     53238.4043
+    ],
+    [
+     "2026-06-01",
+     53036.5455
+    ],
+    [
+     "2026-07-01",
+     52881.9986
+    ],
+    [
+     "2026-08-01",
+     55360.3095
+    ],
+    [
+     "2026-09-01",
+     53714.3955
+    ],
+    [
+     "2026-10-01",
+     51696.3059
+    ]
+   ],
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "iron-ore": {
+   "instrument_id": "iron-ore",
+   "commodity": "iron",
+   "name": "Iron ore CFR China",
+   "unit": "USD/dmt",
+   "cadence": "monthly",
+   "symbol": "PIORECRUSDM",
+   "source": "fred",
+   "source_label": "IMF Primary Commodity Prices via FRED",
+   "notice": "Monthly average price",
+   "note": "IMF Primary Commodity Prices via FRED",
+   "quote_url": "https://fred.stlouisfed.org/series/PIORECRUSDM",
+   "value": 94.3136,
+   "as_of": "2026-10-01",
+   "period": "2026-10",
+   "previous": 100.4409,
+   "previous_as_of": "2026-09-01",
+   "change": -6.1273,
+   "change_pct": -6.1,
+   "change_basis": "previous month",
+   "avg_reference": 103.7151,
+   "reference_points": 12,
+   "spark": [
+    [
+     "2025-11-01",
+     106.23
+    ],
+    [
+     "2025-12-01",
+     107.5864
+    ],
+    [
+     "2026-01-01",
+     107.4455
+    ],
+    [
+     "2026-02-01",
+     100.965
+    ],
+    [
+     "2026-03-01",
+     107.5773
+    ],
+    [
+     "2026-04-01",
+     109.3864
+    ],
+    [
+     "2026-05-01",
+     111.6286
+    ],
+    [
+     "2026-06-01",
+     103.7909
+    ],
+    [
+     "2026-07-01",
+     101.5957
+    ],
+    [
+     "2026-08-01",
+     99.619
+    ],
+    [
+     "2026-09-01",
+     100.4409
+    ],
+    [
+     "2026-10-01",
+     94.3136
+    ]
+   ],
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  },
+  "coal-australia": {
+   "instrument_id": "coal-australia",
+   "commodity": "coal",
+   "name": "Australian thermal coal",
+   "unit": "USD/t",
+   "cadence": "monthly",
+   "symbol": "PCOALAUUSDM",
+   "source": "fred",
+   "source_label": "IMF Primary Commodity Prices via FRED",
+   "notice": "Monthly average price",
+   "note": "IMF Primary Commodity Prices via FRED",
+   "quote_url": "https://fred.stlouisfed.org/series/PCOALAUUSDM",
+   "value": 158.7954,
+   "as_of": "2026-10-01",
+   "period": "2026-10",
+   "previous": 153.84,
+   "previous_as_of": "2026-09-01",
+   "change": 4.9554,
+   "change_pct": 3.22,
+   "change_basis": "previous month",
+   "avg_reference": 112.4376,
+   "reference_points": 12,
+   "spark": [
+    [
+     "2025-11-01",
+     115.4368
+    ],
+    [
+     "2025-12-01",
+     115.6843
+    ],
+    [
+     "2026-01-01",
+     115.815
+    ],
+    [
+     "2026-02-01",
+     122.2093
+    ],
+    [
+     "2026-03-01",
+     140.0561
+    ],
+    [
+     "2026-04-01",
+     142.11
+    ],
+    [
+     "2026-05-01",
+     141.4532
+    ],
+    [
+     "2026-06-01",
+     150.3621
+    ],
+    [
+     "2026-07-01",
+     140.3968
+    ],
+    [
+     "2026-08-01",
+     140.5082
+    ],
+    [
+     "2026-09-01",
+     153.84
+    ],
+    [
+     "2026-10-01",
+     158.7954
+    ]
+   ],
+   "stale": false,
+   "fetched_at": "2026-12-05T01:57:54+00:00"
+  }
+ },
+ "failures": 0
+}
