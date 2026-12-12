@@ -1,0 +1,304 @@
+{
+ "generated_at": "2026-12-12T14:45:57+00:00",
+ "window_hours": 24,
+ "model": "claude-haiku-4-5-20251001",
+ "feeds": [
+  {
+   "id": "gcaptain",
+   "name": "gCaptain",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "id": "splash247",
+   "name": "Splash247",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "hellenicshipping",
+   "name": "Hellenic Shipping News",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "eia",
+   "name": "U.S. Energy Information Administration — Today in Energy",
+   "ok": true,
+   "items": 18
+  },
+  {
+   "id": "rigzone",
+   "name": "Rigzone",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "oilprice",
+   "name": "OilPrice.com",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "id": "lngprime",
+   "name": "LNG Prime",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "mining",
+   "name": "MINING.COM",
+   "ok": true,
+   "items": 36
+  },
+  {
+   "id": "worldgrain",
+   "name": "World Grain",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "id": "gn-hormuz",
+   "name": "Google News — Hormuz and Gulf shipping",
+   "ok": true,
+   "items": 52
+  },
+  {
+   "id": "gn-oil",
+   "name": "Google News — oil market",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "id": "gn-sanctions",
+   "name": "Google News — energy sanctions",
+   "ok": true,
+   "items": 67
+  },
+  {
+   "id": "gn-redsea",
+   "name": "Google News — Red Sea and Suez",
+   "ok": true,
+   "items": 52
+  },
+  {
+   "id": "gn-lng",
+   "name": "Google News — gas and LNG",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "id": "gn-metals",
+   "name": "Google News — metals and iron ore",
+   "ok": true,
+   "items": 46
+  },
+  {
+   "id": "gn-grain",
+   "name": "Google News — grain and fertilizer",
+   "ok": true,
+   "items": 49
+  },
+  {
+   "id": "gn-freight",
+   "name": "Google News — freight markets",
+   "ok": true,
+   "items": 17
+  }
+ ],
+ "counts": {
+  "collected": 654,
+  "candidates": 90,
+  "items": 8,
+  "dropped": 0
+ },
+ "usage": {
+  "input_tokens": 6423,
+  "output_tokens": 838
+ },
+ "status": "ok",
+ "brief_generated_at": "2026-12-12T14:45:57+00:00",
+ "overview": {
+  "text": "Oil plunged to August lows amid tanker attacks in Hormuz and US sanctions on Iranian oil network, while IEA downgrades 2027 supply.",
+  "sources": [
+   {
+    "title": "Oil prices fall 4%, hitting lowest level since August",
+    "publisher": "Fox News",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBobVNyYXRPRWxNMzRhdjlKeF9YX09tY1hRZlpDdFNuLUN0VDk1THNMbFVkd2pEYnJBV01xNnM2bmt5TWZpVjY0UHBialJxZzlBN2RUN01R?oc=5",
+    "published_at": "2026-12-12T13:57+00:00"
+   },
+   {
+    "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+    "publisher": "New Castle News",
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5",
+    "published_at": "2026-12-12T13:39+00:00"
+   },
+   {
+    "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+    "publisher": "The Express Tribune",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5",
+    "published_at": "2026-12-12T12:08+00:00"
+   },
+   {
+    "title": "IEA Sees Russian Refining at Decades Low",
+    "publisher": "Rigzone",
+    "url": "https://www.rigzone.com/news/wire/iea_sees_russian_refining_at_decades_low-12-dec-2026-185295-article/?rss=true",
+    "published_at": "2026-12-12T12:00+00:00"
+   }
+  ]
+ },
+ "items": [
+  {
+   "headline": "Oil prices fall 4%, hitting lowest level since August",
+   "summary": "Crude oil dropped to its lowest price since August amid broader market weakness and geopolitical tensions. IEA sharply downgraded 2027 supply outlook, contributing to the decline.",
+   "category": "oil",
+   "sources": [
+    {
+     "title": "Oil prices fall 4%, hitting lowest level since August",
+     "publisher": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBobVNyYXRPRWxNMzRhdjlKeF9YX09tY1hRZlpDdFNuLUN0VDk1THNMbFVkd2pEYnJBV01xNnM2bmt5TWZpVjY0UHBialJxZzlBN2RUN01R?oc=5",
+     "published_at": "2026-12-12T13:57+00:00"
+    },
+    {
+     "title": "Oil falls below $85 for first time since August as IEA sharply downgrades 2027 supply outlook",
+     "publisher": "UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFVuWTg5aHp5Sko4MUl5OGpVZFhiekpUcENrTDlvUVRqc1FIeUJFcU01bDBnTnV0M1Y1cWFoSDRXVmpZVjRwUWtwdGlUc2ptVnRWb3RVd2lUNXdILXF4MXM3VnBQd19ZQ1B0WGg2OVpNd1ZLTkxDUFJCQjNHa0RGc1gwWm80dENrNXFN?oc=5",
+     "published_at": "2026-12-12T07:49+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Supertanker hits mine, Iran tanker ablaze in Hormuz Strait",
+   "summary": "A tanker was struck by unidentified projectile exiting Strait of Hormuz. Iran's IRGC reported a supertanker caught fire after striking a naval mine, raising tensions.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze",
+     "publisher": "DNE Africa",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSU9SX3pmYjcwcFhraXJOMkt3cXk5dEN4SkVPRnlJTFNjam5vS3l2SEs1UEtDRVN4UnVqWnhnV3ZQclBQd0lxSHZ4QWpmUHJ1YVRQcEtzMzlsTmp4Wmo1VklHTFVPUGF5Q3VlS0Nia3k?oc=5",
+     "published_at": "2026-12-12T13:51+00:00"
+    },
+    {
+     "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+     "publisher": "The Express Tribune",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5",
+     "published_at": "2026-12-12T12:08+00:00"
+    },
+    {
+     "title": "Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC",
+     "publisher": "A News",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeHYwVzhzVTRyZldnbDdtS29DZlVId2xsb2Nmek0yYzFFTmtFdGh5TzFhOWNfRjRlWGU3UXNRMkkzbFZYQ2k3YkRlTTBwbzhVUkVnU09mZGRqdk9MYk53dGlaQ0FIYU5lX21DeTE4VGFhMW45aFNoanZJMG8xNDktMk94UllXcTZBdE9ybndQTjhyc2RqdHZoSzJCaUN1QVhpNUhMWXNjZlY1QkpJdTdQX0d3S1M1YVVwWXhRZUhkRmk?oc=5",
+     "published_at": "2026-12-12T10:57+00:00"
+    },
+    {
+     "title": "Tanker hit by unknown projectile while exiting Strait of Hormuz — UK maritime agency",
+     "publisher": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzJEY3Q4WGh2S2xjRmstNGhMREZoOTFob0ZKR1VaYVJsU3dSSS01aGdvaXdZMzc1NFNkMzY4Sm9neEY0dkJabldxYTBYa3FrcWFyZGR6a29RbHJXc0otTF9SZHdjYWVoR0xSWWc0NzNXM25QRnU5U0ZidkJZRkRrVTdOQmVKS05tNTQwRGtSRm12SXZkaEJCcFEyN3dmeXhyajU4RjZ3c21wd0NGczlmQjBjemVYbkItM1daaGJ3T09LeDFmeE9z?oc=5",
+     "published_at": "2026-12-12T00:47+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "US sanctions global network transporting Iranian oil",
+   "summary": "US Treasury imposed new sanctions targeting a global network that helped transport Iranian oil, escalating economic pressure on Iran's petroleum sector.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+     "publisher": "New Castle News",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPazQ2SG82T19Wcm12NThMQV9aenQ5YTlTRVJSSXFRQUFmQ1AzLWl2MkNVS0dBUmRhMkYwUlFGQnlQb2VRYUV5dVpwZjhGR29LMENZNmRNQnJkeW1oWDVvdjI4MkgtU0JKMW8xUndaeWFrWHF4TnBodUVTd1huU3FjbXNWMFNVZU9DT0FfU0xNN3ViZFpfUWlzTTdGS3lIbmhnM1RaVzJtUjFvUGlhSFV0X2ttcEdtR2F6Q18wa0gyY2lnZDM0R0tYYURhSThjNFdPYnRnb3hNMWt4eDB2RjRNUlp1cHd0emNyM1c2TnZkcFFMRkdyTk5ETWQzalJGVnF4QTFRNHBYUkE1SS1IS0hnTDNqa3ZTVUxtd2g4SA?oc=5",
+     "published_at": "2026-12-12T13:39+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Ukrainian attacks cut Russian oil refining to post-Soviet lows",
+   "summary": "IEA reports Ukrainian strikes have reduced Russian oil refining capacity to decades-low levels, causing fuel shortages across the country.",
+   "category": "oil",
+   "sources": [
+    {
+     "title": "IEA Sees Russian Refining at Decades Low",
+     "publisher": "Rigzone",
+     "url": "https://www.rigzone.com/news/wire/iea_sees_russian_refining_at_decades_low-12-dec-2026-185295-article/?rss=true",
+     "published_at": "2026-12-12T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "LNG tankers transfer fuel as Hormuz tensions persist",
+   "summary": "LNG tankers appear to be transferring cargo in response to escalating security tensions in the Strait of Hormuz, affecting regional supply logistics.",
+   "category": "gas-lng",
+   "sources": [
+    {
+     "title": "LNG Tankers Appear to Transfer Fuel as Hormuz Tensions Persist",
+     "publisher": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGE3OVRQS1VzVUZzb19sQXdFRDNrak41bXZTYVBSMXZ5R0ltTGF1LVZZVGxpQ3BfM0JZYmVVNWVHQ000SFl5X1JGVm9DRVp6NTJ1d1FQVElMc3JZMUtwMXNsSTAyYjNuN2Y4bmxqeFNsRmVmakg5MVhvSTFvSnN0TE5xbVBJWG1oekFFcnZWLTR5ZHVTY1ZSZg?oc=5",
+     "published_at": "2026-12-11T22:50+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Corn and wheat sink to new lows; China buys sorghum",
+   "summary": "Corn and wheat prices hit new lows while China purchased sorghum ahead of Trump-Xi talks. USDA cut US corn export forecasts, pressuring prices further.",
+   "category": "agri",
+   "sources": [
+    {
+     "title": "Corn and Wheat Sink to New Lows as Cotton and Hogs Rally; China Buys Sorghum Ahead of Trump/Xi Talks",
+     "publisher": "Ag Bull Trading",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGotS1ZSa242MzNWYlc0aXYyLUhRakcyaVZtc3g1ZWJZckU2Z0FvMUJac3dwZ2dkUDlRYjdHUWtxRHU2Y2JqS0V3MGFPMjloRFBYUGJacHZuVG93Um5seWg4dk5vQnZfdUNpSVRON3pyYVZuVW9vREhQNmtJX29TS0VzTmlINU50RENPemZhb1QySWowREVzX1hZb0ZzU2oyWjExcFMxRTVXNW1YWUZJQnNvU1huVUNzR293TVF0OVc?oc=5",
+     "published_at": "2026-12-12T13:13+00:00"
+    },
+    {
+     "title": "CBOT corn extends losses after USDA cuts US export view",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU051dE42VW9IcjRpcktJSFlwU3RLSUxrNDFEWGJxcDM0Y2o1S1FpOU1GWmVHX1hBR0NnRVdiLTBpS1lRazU2VTA0QzNxOEUzY3ZNakNhNGY3SVM3T0w2WFRsblR3dGM4X0hlRzhCZFZRcUNzbDVwOGN1ekJ5QUlMX1BraUhUOURzU2NZY0d4N2g1S095WV9uQW83cG91RktET0hRWElHSXhoNnd3bVdZQkJyNDZaWjVOVFNkOGQxRmZUUDQ?oc=5",
+     "published_at": "2026-12-11T19:34+00:00"
+    },
+    {
+     "title": "Sorghum sale to China boosts exports, hopes",
+     "publisher": "Agri-Pulse Communications, Inc.",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGp6cTJHeG1XY3BOVWhsRWhJM01iZ1FDUWhOUjYxSXFNMUJQYjY2QmZ0ZklaWXlfV3VtM05FZ001WnRtYkk0TjJPYlFfZjk4Q1B4RnVvbzgyblFIUGF4Tnp5Z3J0ZUxzV0RGT2h5bEtuTkZ0TDB0UG52T2gwLVJFMVdadWFYTDFNMFk4Nw?oc=5",
+     "published_at": "2026-12-11T18:45+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Freight rates surge 15.85% on Europe routes as container stocks dive",
+   "summary": "Container shipping rates on European routes surged despite broader market weakness, with spot rates from China to Europe rising over 20% in two weeks.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "Container Shipping Trio's Shares Dive Over 3% Even as Europe Route Rates Surge 15.85% for Third Straight Gain",
+     "publisher": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS09qOTdjYnEyOVMzcVkyMzhaYUNZVlRqZUJRN0xZaUFzamNybEpaVzB1YnROcnBMUEJnS1Y0eW9IU0FXUEZRMjQ1ZkhPcmtEOElDaTRlSnRLdG5JQ1F6a0JqVkZHcTN1cWl2bk82MGlBdmViV2c?oc=5",
+     "published_at": "2026-12-12T09:55+00:00"
+    },
+    {
+     "title": "Spot Freight Rates From China to Europe Rise More Than 20% in Two Weeks, Drewry Reports",
+     "publisher": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHIyekNtNXRpRFBKeC04SHdKMkFELUk5LUg1R1pjdkRoampKRXF4ZFF6d0VfbjhNOXQ1TDc3c2FIZm11NDBkdXIyWnFKNG1EeS05M1VLVzVkZnhyTE1NTDNfLXhEM1A1RUZxWEwtdEdTdVhNc3pCcGhLemNZV2RPbE5tUVNqREk?oc=5",
+     "published_at": "2026-12-11T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Copper prices decline as LME weakens; scrap remains resilient",
+   "summary": "LME copper weakness drove prices lower while scrap markets remained resilient amid supply constraints. Aluminium billet stocks hit new yearly lows.",
+   "category": "metals",
+   "sources": [
+    {
+     "title": "India: Copper prices decline as LME weakens; scrap market remains resilient amid supply constraints",
+     "publisher": "BigMint",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2NDTVF1ZjJOVkxuY25FUXprREpMQ2pCUlhJRzhaRVkxN1BDZkhOc1dvcmg3a0RzMjNtY0I0aEJjQmZHb1dvY2RKYV9GQkFCalFaVVF5UlBqWGs0ejJFWVpJeGhWSEVMeEdsQ1ZzRFlKZXNnSjdseVZQV29QX29jVnBlV281dXJIaXNrT0tDMmdqTFM4T1ZJdkZmUnczcVhIUHQydnVRRXdKR3RjOGhRdE9IME9waDEtWFNtd2hwX2FMSFFlSFVmNGpYdmdsOFNfZjlqdXlZMS05d0U?oc=5",
+     "published_at": "2026-12-12T06:51+00:00"
+    },
+    {
+     "title": "Aluminium billet stocks hit new low for the year as fees widen on price slump",
+     "publisher": "AL Circle",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2s5ZHRoMGNLZWd0elFqdWYxb3ItLTJEQzFXblliWEJLVG1wUXVVOEc4OERsYmw2Vm5kMlc2VmxHbEFxNVNyaWJRTkZOVXdkTlE2REdVMGZEVjRpZmUwS1BJSG5yR0N5T0xia19tbHYyT3FjT3pjQ1BxY0JibnZidjhaSEpFTVAtNFJQQm1VYzU5VDNYZEYxb0hNNzI5Uzg0ejhvdE1oMUtmMVN2aTFSdVd4MVVmbDFNWHI3ZUhzTGZVTFIxbV9N?oc=5",
+     "published_at": "2026-12-11T21:20+00:00"
+    }
+   ]
+  }
+ ]
+}
