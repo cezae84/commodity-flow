@@ -1,0 +1,286 @@
+{
+ "generated_at": "2026-12-19T12:01:15+00:00",
+ "window_hours": 24,
+ "model": "claude-haiku-4-5-20251001",
+ "feeds": [
+  {
+   "id": "gcaptain",
+   "name": "gCaptain",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "id": "splash247",
+   "name": "Splash247",
+   "ok": false,
+   "error": "mismatched tag: line 93, column 2"
+  },
+  {
+   "id": "hellenicshipping",
+   "name": "Hellenic Shipping News",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "eia",
+   "name": "U.S. Energy Information Administration — Today in Energy",
+   "ok": false,
+   "error": "GET failed: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "rigzone",
+   "name": "Rigzone",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "oilprice",
+   "name": "OilPrice.com",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "id": "lngprime",
+   "name": "LNG Prime",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "mining",
+   "name": "MINING.COM",
+   "ok": true,
+   "items": 36
+  },
+  {
+   "id": "worldgrain",
+   "name": "World Grain",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "id": "gn-hormuz",
+   "name": "Google News — Hormuz and Gulf shipping",
+   "ok": false,
+   "error": "GET failed: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "gn-oil",
+   "name": "Google News — oil market",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "id": "gn-sanctions",
+   "name": "Google News — energy sanctions",
+   "ok": true,
+   "items": 66
+  },
+  {
+   "id": "gn-redsea",
+   "name": "Google News — Red Sea and Suez",
+   "ok": true,
+   "items": 41
+  },
+  {
+   "id": "gn-lng",
+   "name": "Google News — gas and LNG",
+   "ok": false,
+   "error": "GET failed: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "gn-metals",
+   "name": "Google News — metals and iron ore",
+   "ok": true,
+   "items": 52
+  },
+  {
+   "id": "gn-grain",
+   "name": "Google News — grain and fertilizer",
+   "ok": true,
+   "items": 54
+  },
+  {
+   "id": "gn-freight",
+   "name": "Google News — freight markets",
+   "ok": true,
+   "items": 24
+  }
+ ],
+ "counts": {
+  "collected": 480,
+  "candidates": 90,
+  "items": 8,
+  "dropped": 0
+ },
+ "usage": {
+  "input_tokens": 6724,
+  "output_tokens": 680
+ },
+ "status": "ok",
+ "brief_generated_at": "2026-12-19T12:01:15+00:00",
+ "overview": {
+  "text": "Gulf shipping attacks escalate and Houthi strikes continue; Iran oil sanctions tighten as supply risks rise and freight costs stay elevated amid regional conflict.",
+  "sources": [
+   {
+    "title": "Gulf Shipping Attacks Reach Wartime High",
+    "publisher": "gCaptain",
+    "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+    "published_at": "2026-12-18T16:37+00:00"
+   },
+   {
+    "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+    "publisher": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+    "published_at": "2026-12-18T21:30+00:00"
+   },
+   {
+    "title": "US Sanctions 2 Indian Firms and 3 Executives Over Iran Oil Trade in Major Seven-Country Crackdown",
+    "publisher": "www.oneworldnews.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0xJRFpyOGh1cjRsQ1V2SVJSZGdwSEdqTDNqdExSQ3ZGOXVEVEVtdXVLYTRYTFpZRmpkS19rN21iejNKcHp1c2plc0JERHZEcjVIdldjY2Z0dUp4UTFmMEE2NU5NZWl3dFlIcjR3bVJISVhXdng0WHQ1Um5sQ2ZETmVoRlNQUzMwc09TX2thblBGdkJZQVliWGpidEw3TkN6RVVGNl96dUZaR19XZHFB?oc=5",
+    "published_at": "2026-12-19T08:51+00:00"
+   },
+   {
+    "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+    "publisher": "DatamarNews",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDhWeDBjNDhnTlNFV0xVT0ZiOGZ2eGVhSVYyMXh3TmZWNHJZRmlPdHExeXJIRTZlcHFEeE41a2tQaTgzaHYyZmhuRUdDYmFGQUctWXVBano0cE10VDY3eXdKejlMQjdyZndXOUM5aWo5SjhFeEJmYjZ4NnJpU1N0VGFNNVNYTFVxeFlWQzc1SzBGZjNFdFpsMHRabFRrRjRfNHJUOGJEQXl4cFRYQldFWWxR?oc=5",
+    "published_at": "2026-12-18T21:19+00:00"
+   }
+  ]
+ },
+ "items": [
+  {
+   "headline": "Gulf shipping attacks reach wartime high intensity",
+   "summary": "Iranian attacks on merchant shipping in the Gulf reached highest intensity since war began, with 14 ships struck over four days, escalating supply and insurance cost risks.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Gulf Shipping Attacks Reach Wartime High",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+     "published_at": "2026-12-18T16:37+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Brent crude reclaims $90 amid Gulf tanker attacks",
+   "summary": "Brent crude traded above $90 per barrel as Gulf tanker attacks clash with expectations of surplus, with oil posting biggest weekly gain in two months.",
+   "category": "oil",
+   "sources": [
+    {
+     "title": "Brent Crude Reclaims $90 as Gulf Tanker Attacks Clash With Surplus Forecasts",
+     "publisher": "FXLeaders",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGZ6bjV4cTVMaHgxSGo1V3NCYml2UllUSEhVcVM3Wi14ZUpwT1RoY2RqYzA2NWxhMmM3YXAzVzBLYWxVZ0IzcGNDWWZyaGROdl9hNWROdm9ZeUlVd1JDdUxLUnZmcHQ1NFd4MUF2bXF0ZEhNWV9RdDl2ZS1NVnl3NkV2UTF4YmoybV8wVnR3bG9odi1TbVJucThNNTJsYzE1MFJoRFFNaXFPNlFmdDlnZjJEVC10SnZUZlE?oc=5",
+     "published_at": "2026-12-19T11:37+00:00"
+    },
+    {
+     "title": "Oil Posts Biggest Weekly Gain in Two Months",
+     "publisher": "Rigzone",
+     "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/?rss=true",
+     "published_at": "2026-12-18T20:33+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Saudi tanker sinks off Djibouti; seven people missing",
+   "summary": "A Saudi-linked oil tanker sank off Djibouti with seven crew members missing, contributing to supply concerns amid Gulf shipping disruptions.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+     "publisher": "WRAL",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXZsaW1nR25BV3B5eFRubWc3a1c4UVRUQ0JlT0xmNlVTdHkyaTAtQy1ZOTM0SGFYLW9SUV9OdjNMTTg4NUc2ZEktUVlnYk5MdEwybDM4RnQ3Rm9CRmpLQjBNZ0VhcnpwRUpvSzVoQUpZcjVvNk5SYkhTcGhBaDdhb1hReEtBSHFWSDZNMDhhanY5MDRDTnI4MW5NTUdXQkdoUm11U1p3bw?oc=5",
+     "published_at": "2026-12-19T09:44+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "US tightens Iran oil sanctions, targets two Indian firms",
+   "summary": "US sanctioned two Indian companies and three executives for Iranian oil trade in a major crackdown, while lifting sanctions on a network accused of smuggling Iranian oil.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "US Sanctions 2 Indian Firms and 3 Executives Over Iran Oil Trade in Major Seven-Country Crackdown",
+     "publisher": "www.oneworldnews.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0xJRFpyOGh1cjRsQ1V2SVJSZGdwSEdqTDNqdExSQ3ZGOXVEVEVtdXVLYTRYTFpZRmpkS19rN21iejNKcHp1c2plc0JERHZEcjVIdldjY2Z0dUp4UTFmMEE2NU5NZWl3dFlIcjR3bVJISVhXdng0WHQ1Um5sQ2ZETmVoRlNQUzMwc09TX2thblBGdkJZQVliWGpidEw3TkN6RVVGNl96dUZaR19XZHFB?oc=5",
+     "published_at": "2026-12-19T08:51+00:00"
+    },
+    {
+     "title": "US Sanctions 2 Indian Firms, 3 Officials Over Iranian Oil Trade",
+     "publisher": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVzdscDE0cHlUYmdCa1dud1BMOFo4NnQ2SkxPSzUwa1p1WGw3ME9JSUNqdTk5RGxLNVRKUEwzSjBzWTR3X0lkWHpzNVJoc2NqRXNFU09tdU9zdldfOE81NGRFTVNiSjhGaWU0Sk0zUlFOQnZDSjJrVERWQXdFdjlnbC11NnVXX3AyU1g2UVVaZVdfbl9vUUZuSGxSNEN5bUxkWHBDTGZ30gGuAUFVX3lxTE0tLU03Z1BMM0J5Nk5XcVFDcTBob19vVENmTmtieGxqc2k4YmRQa2VQZjdBY1J3NnRQM0ZCZTQ2ZTM2OTZCR2t4RFpoeFhRak9xeTFsemo2TVk1QUpLYlpzOHlZYlY3X2tnMW9mMzVkMUcxdFdtamhjQy1vdk1XWnF0VGFsRmZtWkxheU83Y0t4MFF0REhhSThxRFlrM29sMEMwcmdPd2syS2ZjakhpQQ?oc=5",
+     "published_at": "2026-12-19T03:41+00:00"
+    },
+    {
+     "title": "US sanctions firms in India, China, UAE over Iranian oil",
+     "publisher": "NewsBytes",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0RoOWF2WHFBXzlYQUpucm5xMVJHTWJ1eGxnMy1FRjVqUVhEV1ZFeENCcjExVExpMkw0WTZRTHE0dWREbjRVZmpfVTJZRmNETzA2bjZEaFREdUl0RmJIaXVnV0JQcmwxMzVBNC1wd2tWUjhpcXZqaW9qYW1MVzhNeDNUcEN1N0M3TVBuNTJPSlNsYXRJVHRkZWFCNi1UeTlP?oc=5",
+     "published_at": "2026-12-19T02:32+00:00"
+    },
+    {
+     "title": "US Lifts Sanctions on Network Accused of Smuggling Iranian Oil -",
+     "publisher": "WANA News Agency",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWM0eDlDSnNCVnBKWnhNYTJOU2FMMVIweFZkZzE5Wmd5eEZUZUhCYkhlRWp1S01HWGU3cW9ZYVdSZUhNQ2FCemZvNGl4ZjRqUkc2MnR2N3FsX1ByM0FzVVhVVG1TUUV6M3pPVUl3dGxOQjk1STlOeHFzcHppRWFHNk5FOGdfb3NUOEE?oc=5",
+     "published_at": "2026-12-19T11:53+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Houthis claim attacks on Saudi oil refineries and plants",
+   "summary": "Yemen's Houthis claimed Friday attacks on two Saudi oil refineries, two power stations, and a natural gas plant; Saudi Arabia confirmed attack on electricity distribution station.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+     "publisher": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+     "published_at": "2026-12-18T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Oil shipping costs remain elevated until Middle East conflict ends",
+   "summary": "Goldman Sachs said shipping costs will stay high until Middle East tensions resolve, with war insurance costs rising as Iran widens attacks on Gulf vessels.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+     "publisher": "DatamarNews",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDhWeDBjNDhnTlNFV0xVT0ZiOGZ2eGVhSVYyMXh3TmZWNHJZRmlPdHExeXJIRTZlcHFEeE41a2tQaTgzaHYyZmhuRUdDYmFGQUctWXVBano0cE10VDY3eXdKejlMQjdyZndXOUM5aWo5SjhFeEJmYjZ4NnJpU1N0VGFNNVNYTFVxeFlWQzc1SzBGZjNFdFpsMHRabFRrRjRfNHJUOGJEQXl4cFRYQldFWWxR?oc=5",
+     "published_at": "2026-12-18T21:19+00:00"
+    },
+    {
+     "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+     "publisher": "gCaptain",
+     "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+     "published_at": "2026-12-18T17:06+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Eight nations call for end to attacks on shipping routes",
+   "summary": "Eight countries called for end to attacks on shipping in Black Sea, Hormuz Strait, and Red Sea amid escalating threats to seaborne trade security.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea",
+     "publisher": "Arab News PK",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekJ5RHY3N1FUelVJaExYZHNPTGxkUHhJcklsWmFkX0JvclItazk0YmkxdDl3VS1tUG16UDkzaXE1Y0F1YTRvclpVbXl3ZmNUZUdGM3BEUXR2RWp3VWstLXNhbGZVajJqVnRKaGM5ZFY0XzM2LVFFZzIzanZWbmk0bGE1S29EZk9QeHd0UXhqNWVvM3pLR0RLNmJYMWdrVTg2ZVJOWFRSMEZOLUtzZmlwd2JSel9TQ0FOWmNPa3hhMA?oc=5",
+     "published_at": "2026-12-19T00:57+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Ukraine wheat flour exports fell 31.7% year-on-year",
+   "summary": "Ukraine's wheat flour exports declined significantly, reflecting ongoing disruptions to grain trade from regional conflict.",
+   "category": "agri",
+   "sources": [
+    {
+     "title": "Ukraine’s wheat flour exports fell by 31.7%",
+     "publisher": "УкрАгроКонсалт",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGUtOVpKaHZaWG5WdVlfUG9HcDF4OEFQZjA0OF90MlpQVDI3VGFjZXJxR2JadFFzYVczdE9JVW96RnAzUFY1LVotMU1QWVVjTDZVNFRmMnYyd3gtWE1DSWFPUzdKMEo0ckRLdHpwQnBNazlvQl9MMVpSTG91NGY5UWZFcw?oc=5",
+     "published_at": "2026-12-19T06:31+00:00"
+    }
+   ]
+  }
+ ]
+}
