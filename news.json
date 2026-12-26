@@ -1,0 +1,322 @@
+{
+ "generated_at": "2026-12-26T18:51:00+00:00",
+ "window_hours": 24,
+ "model": "claude-haiku-4-5-20251001",
+ "feeds": [
+  {
+   "id": "gcaptain",
+   "name": "gCaptain",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "id": "splash247",
+   "name": "Splash247",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "hellenicshipping",
+   "name": "Hellenic Shipping News",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "eia",
+   "name": "U.S. Energy Information Administration — Today in Energy",
+   "ok": false,
+   "error": "GET failed: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "rigzone",
+   "name": "Rigzone",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "oilprice",
+   "name": "OilPrice.com",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "id": "lngprime",
+   "name": "LNG Prime",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "mining",
+   "name": "MINING.COM",
+   "ok": true,
+   "items": 36
+  },
+  {
+   "id": "worldgrain",
+   "name": "World Grain",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "id": "gn-hormuz",
+   "name": "Google News — Hormuz and Gulf shipping",
+   "ok": true,
+   "items": 80
+  },
+  {
+   "id": "gn-oil",
+   "name": "Google News — oil market",
+   "ok": true,
+   "items": 52
+  },
+  {
+   "id": "gn-sanctions",
+   "name": "Google News — energy sanctions",
+   "ok": true,
+   "items": 50
+  },
+  {
+   "id": "gn-redsea",
+   "name": "Google News — Red Sea and Suez",
+   "ok": true,
+   "items": 40
+  },
+  {
+   "id": "gn-lng",
+   "name": "Google News — gas and LNG",
+   "ok": true,
+   "items": 66
+  },
+  {
+   "id": "gn-metals",
+   "name": "Google News — metals and iron ore",
+   "ok": true,
+   "items": 29
+  },
+  {
+   "id": "gn-grain",
+   "name": "Google News — grain and fertilizer",
+   "ok": true,
+   "items": 23
+  },
+  {
+   "id": "gn-freight",
+   "name": "Google News — freight markets",
+   "ok": true,
+   "items": 10
+  }
+ ],
+ "counts": {
+  "collected": 503,
+  "candidates": 84,
+  "items": 8,
+  "dropped": 0
+ },
+ "usage": {
+  "input_tokens": 4877,
+  "output_tokens": 845
+ },
+ "status": "ok",
+ "brief_generated_at": "2026-12-26T18:51:00+00:00",
+ "overview": {
+  "text": "Tanker strikes in Strait of Hormuz spike risk to global oil flows; EU bans Russian LNG; Nigeria boosts crude output.",
+  "sources": [
+   {
+    "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz",
+    "publisher": "Tehran Times",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
+    "published_at": "2026-12-26T18:28+00:00"
+   },
+   {
+    "title": "Three more tankers catch fire in the Strait of Hormuz · Near East News",
+    "publisher": "Yakın Doğu Haber",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktYTjg0NHlmWFNEV2gwNERONVllem1YSTBlR2xGZWM5MjdCM2tRWlcyM1RzNm1SczhRbVVpQ1pDWjdTeGYwSDVmUVBxX19vSlFYTkxVYWY2NWljSTByMlpUaXFJU2dUVE15ZE9MaW5taWhFQU16aUdhRXp3ejlHaDUwbHI4QkpucXc4?oc=5",
+    "published_at": "2026-12-26T14:11+00:00"
+   },
+   {
+    "title": "Two more oil tankers suffer explosions after hitting naval mines in Strait of Hormuz: IRGC Navy",
+    "publisher": "PressTV",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeHhkNXRMWFFSSEpUY2Z5WXZlMEtMSmdNaEhTaW1GbnpxYUhaLVBjdWdOZWtheE04LXhpN0N3eEdXdkFmMld4VG1FcDFxZldzS0ZUdFJWSy05RkltMTZlWWJHazNOZmlscnpYVm1vZ2hsX0NWajFQeUFtcHVNUkd3eFdIeTFKbjBjd3VWRGFQNjBEakY3QWRneFNaaC1IQjh2LWgwd1RiWE96T244LW5sb3FhTHA0MnVmNTVDX2poMGp0UUQwYlJVNHFDS01tYURvRWZsNE5vbFpma1BBX0E?oc=5",
+    "published_at": "2026-12-26T11:16+00:00"
+   },
+   {
+    "title": "Iran’s IRGC Reports Explosions and Fires Aboard Two Oil Tankers in Strait of Hormuz, Blames Naval Mines",
+    "publisher": "Hindusthan Samachar English",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDN5Nl8zel82YmlBWWZKU2lDUzl1RGdwUng4d2ZFd0tCamlaU3hacTdtT1JrNERKTFdyTjVPZ2Nhb0p2WnRITmJuSGp0MXR4dTJCWURSSnozTjNuZEdvSWViNDJ6bzgwOXYxNmpUeWN6ZU5Pek8yUXI0RkpyWGhYWFprR0ZiUjhId29kZzFNS0I0WEk?oc=5",
+    "published_at": "2026-12-26T10:46+00:00"
+   }
+  ]
+ },
+ "items": [
+  {
+   "headline": "Multiple tankers hit by mines in Strait of Hormuz",
+   "summary": "Four oil tankers struck naval mines in the Strait of Hormuz, with fires reported aboard. IRGC blamed ship-to-ship transfer operations near the chokepoint.",
+   "category": "oil",
+   "sources": [
+    {
+     "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz",
+     "publisher": "Tehran Times",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
+     "published_at": "2026-12-26T18:28+00:00"
+    },
+    {
+     "title": "Three more tankers catch fire in the Strait of Hormuz · Near East News",
+     "publisher": "Yakın Doğu Haber",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTktYTjg0NHlmWFNEV2gwNERONVllem1YSTBlR2xGZWM5MjdCM2tRWlcyM1RzNm1SczhRbVVpQ1pDWjdTeGYwSDVmUVBxX19vSlFYTkxVYWY2NWljSTByMlpUaXFJU2dUVE15ZE9MaW5taWhFQU16aUdhRXp3ejlHaDUwbHI4QkpucXc4?oc=5",
+     "published_at": "2026-12-26T14:11+00:00"
+    },
+    {
+     "title": "Two more oil tankers suffer explosions after hitting naval mines in Strait of Hormuz: IRGC Navy",
+     "publisher": "PressTV",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeHhkNXRMWFFSSEpUY2Z5WXZlMEtMSmdNaEhTaW1GbnpxYUhaLVBjdWdOZWtheE04LXhpN0N3eEdXdkFmMld4VG1FcDFxZldzS0ZUdFJWSy05RkltMTZlWWJHazNOZmlscnpYVm1vZ2hsX0NWajFQeUFtcHVNUkd3eFdIeTFKbjBjd3VWRGFQNjBEakY3QWRneFNaaC1IQjh2LWgwd1RiWE96T244LW5sb3FhTHA0MnVmNTVDX2poMGp0UUQwYlJVNHFDS01tYURvRWZsNE5vbFpma1BBX0E?oc=5",
+     "published_at": "2026-12-26T11:16+00:00"
+    },
+    {
+     "title": "Iran’s IRGC Reports Explosions and Fires Aboard Two Oil Tankers in Strait of Hormuz, Blames Naval Mines",
+     "publisher": "Hindusthan Samachar English",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDN5Nl8zel82YmlBWWZKU2lDUzl1RGdwUng4d2ZFd0tCamlaU3hacTdtT1JrNERKTFdyTjVPZ2Nhb0p2WnRITmJuSGp0MXR4dTJCWURSSnozTjNuZEdvSWViNDJ6bzgwOXYxNmpUeWN6ZU5Pek8yUXI0RkpyWGhYWFprR0ZiUjhId29kZzFNS0I0WEk?oc=5",
+     "published_at": "2026-12-26T10:46+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "EU bans all Russian LNG imports from January 1, 2027",
+   "summary": "Russia's LNG tankers rushed to EU ports before the full import ban takes effect. The sanctions cut off a key market for Russian gas exports.",
+   "category": "gas-lng",
+   "sources": [
+    {
+     "title": "EU to fully ban Russian LNG imports from January 1, 2027",
+     "publisher": "JFeed",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1g5TWhxVEdTWkFjUXdrSkR4RlFKenNfMy1vbDNEVmpCblJaMDVaN05FNWNlM0JIZG5jRFJyWTEza0FTdG5VQWhxZ3VRUVVFbm1lRG9lbFFDX3BIWEhLRU1CcU5rNGs3T0R0dkRKSnRwTnVrQmpVUXNJRmVjRzZqNjNUUTA0ZVBJbzl5VmZHUkJ5T1BPOUd5UkNucw?oc=5",
+     "published_at": "2026-12-26T17:58+00:00"
+    },
+    {
+     "title": "Russian LNG tankers rush to EU before new sanctions take effect - Bloomberg",
+     "publisher": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1dfdW02VUFncWo1cE5zMTV5UlpxYXFaald0b2lDMUhZZHBCSGxEcDc3cDFPVUd3dE5CTkl2dlVUT2NCTGNmREdIcmZncFdMc0JxU3NIMl9sZlZaNGhJQW5INFQydGViWVoyQmdvSllZMVd5bGl3MUdnQ2FDQUJnWkl1dVE2dFZMYWdzODEwQ3hFOUU?oc=5",
+     "published_at": "2026-12-26T18:25+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Nigeria extends crude output gains for seven months",
+   "summary": "Nigeria's crude oil production rose 1.72% as OPEC quota compliance extended. Output gains position the country as a growing producer.",
+   "category": "oil",
+   "sources": [
+    {
+     "title": "Nigeria Extends OPEC Quota Streak To Seven Months As Crude Output Rises 1.72%",
+     "publisher": "LEADERSHIP Newspapers",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tOYWlMd1RSTnZVZGxTbXRTc2E3cmp4SFFvdEg3OGNVY2NtRHVLdkh4dGc0YklPaFBKbWg4cE9hVmhpbGVXbFdxdncwNktxWTdzWlVKb00xMkhvUEtjRDdEUG45VEItQkx5N3luVEZndERvVU0tbzFuY0d3WUc4alNpV3lyOVR0eGxYZ29kbU0tNHRmUktoNU1Jc29ndWNX?oc=5",
+     "published_at": "2026-12-26T16:23+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Houthis strike fuel port at Ras Isa, Yemen",
+   "summary": "Airstrikes targeted a fuel vessel at Yemen's Ras Isa port, halting operations and killing two according to Houthi reports. Saudi-led coalition denied targeting civilians.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Ship hit at Yemen fuel port as Houthis threaten Saudi ports",
+     "publisher": "Antigua News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG93QnRwRVBKZlJrNDBYV3VTQXpIR2R4SUVrM1JfX3VkMFh2LWI3U3ViSzJwSms1UVpfLVpuMTNEN2VOdmVNTFFBVlFtaTdKaTRndHhJX2dSS1RUZHNZNkRRRGlNX3Zta2JrelNxUm5xOFhjbWFtMUhNR1ZTRDVHUXJtc0NrdEtRRGc?oc=5",
+     "published_at": "2026-12-26T11:34+00:00"
+    },
+    {
+     "title": "Airstrike Targets Fuel Vessel at Yemen's Ras Isa Port",
+     "publisher": "Yemen Online",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41dnA4V0daMEZMV25BaUdZRFF4NVZVT2ZwRDl1Zk02MTBVQzVqYUVZVF9lSV84amI2clQ4YTFzWmhPNVd0cEdWRVJhUExpWlZKcGVwMGtTNGVLZw?oc=5",
+     "published_at": "2026-12-26T07:07+00:00"
+    },
+    {
+     "title": "Airstrike hits vessel unloading fuel at Yemen port, Houthis report multiple casualties",
+     "publisher": "Islamabad Post",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUZCeXBQLUVobFJXekt0M20wbmxhUWlDX3BJSVdSRkFzTDJzU1p0VHF5OVRCeXVFUjVqWWxLNnEtWDdUZjVoQjZ0UHlEb19FRzZoOGJYaV81WVBKMzBWdW16bl9zOHcyUUtIVlBHTUFnYnBuSUZSY050czVsemFnNF9hN1lIRWMxRFJGVEdDM2pGc1lnZDhqNHJWVk81bnhaajIwU0F4NVVJWVFCVHlzUjA3U0Z0UQ?oc=5",
+     "published_at": "2026-12-26T05:27+00:00"
+    },
+    {
+     "title": "Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians",
+     "publisher": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5",
+     "published_at": "2026-12-25T23:12+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Asia-Europe shipping costs surge 39% in one month",
+   "summary": "Shanghai-Rotterdam freight rates jumped 39% as port congestion and early bookings drove demand. Rising costs add pressure on export businesses.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "Shanghai–Rotterdam freight rates surge 39% as port congestion and early bookings drive demand",
+     "publisher": "Maritime Gateway",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHBseTRNYzMyWDh3VjRHV1RzWGZoY3BaYkV0WVV5cGN6THRxNmZBVlR5Q3FhaWx1QWlXY1BxZldVTWlsSDhYa1pVc2pBQXZvVFA2U3FLM2t4RHJNYTJMaWMweEFzZkVaTDAyTlNUYUhCYWNPdzBRRWR0X0NySGY3NHhSczdsUWpvWU1pLUJveU9rd25nOTloM0RlY1hqck5zQ040dUtWeWM5UU5EMUlEUGRvU0Z0NWlSWU1BVWpfNkpvQUk?oc=5",
+     "published_at": "2026-12-26T01:22+00:00"
+    },
+    {
+     "title": "Rising shipping costs and surcharges put additional pressure on export businesses.",
+     "publisher": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEpfRE5rYnVLVGd3cXdfTnFmZFNGbG5kZm11N1Babl9NS1Q2NkhjTS1jbGwyemh5dnV3OW5Ca05YOTZWY0ZzR2MxMkpVWGV0Y09nRjM3V1R1M0R3ME5YRVdWWElxdTJLT1Q5VWJQZjA3Q0lnQ2o5Ynp0ak5RQ3EwQnlxcjZmb0I5R256TVBn?oc=5",
+     "published_at": "2026-12-26T01:26+00:00"
+    },
+    {
+     "title": "Asia-Europe shipping costs surge 39% in a month as port congestion, demand push rates up: Report",
+     "publisher": "Asia Insurance Post",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RV1VUQi1SNHFiMnpsVF9hZ2RyWDVFQmFVT2lJM0ZvaHJfNGFGaDZJUEU3X0wzWUp3cG0tbnkxWHh6TGljWTh6UDNCcUpuZThSR2dpdmVHcw?oc=5",
+     "published_at": "2026-12-25T20:57+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Europe's gas withdrawals slow as LNG imports hit records",
+   "summary": "LNG imports reached record highs in Europe as gas storage withdrawals slowed. The surge reflects response to supply concerns and winter demand.",
+   "category": "gas-lng",
+   "sources": [
+    {
+     "title": "Europe's gas withdrawals slow as LNG imports hit record highs",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWkRQNDA3akthY2JCYTlLRTBKRjNEd3h1WW9GNHFQWlFhMGUtWmtWdWt3YXpDbUk1d2RpZzRaRjlaOGlkRVZVUlJSLThXalBwN3ZPMldpS2k1SmxnOUxvNlFkVEdwNkJkTTRRTjZaUzUtb0tNSGhHYjJGMTVQSWtSNmU1RmltZw?oc=5",
+     "published_at": "2026-12-26T14:20+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Brent crude ends near $91 after midweek fall",
+   "summary": "Oil prices finished the Christmas week around $91 per barrel after a midweek decline. Market tracked global trends amid supply concerns.",
+   "category": "oil",
+   "sources": [
+    {
+     "title": "Oil Prices End Christmas Week Near $91 After Midweek Fall",
+     "publisher": "WE News English",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU53RktWVDVwVWFCb0ZGeTV3SjBKWFR5Unk0NE5vYmFod3NXR1dxaXliVHo2ZkRSdWxrZnNnVF93bTA4akVOWVlsU0o1ZVd3bTJ4REkwcldqV1lMZ3VCNmZXdUtpeFBSWHdVQktjbDh1S29oVHhjY3R1djFEYVNEXw?oc=5",
+     "published_at": "2026-12-26T06:30+00:00"
+    },
+    {
+     "title": "Crude oil futures rise tracking global trends",
+     "publisher": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iTjRuWGoyQUNMSlFheHZrcXhJSkR3RHlVYXNfT2ktUDNSNmwydjRfSXFCS29ON3hmNi1ydWtxVmZBVnZ5TG5hUUNETS11MnZTaTVDSGtJRjJwTUxCQzM2bm9FZm1mOUt0ZnVvWHRmMHVrUUVUV0lUdWp3WnZ1UQ?oc=5",
+     "published_at": "2026-12-26T04:28+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Brazil weather adds premium to soybean complex",
+   "summary": "Brazilian weather patterns supported soybean prices. Brazil's exports to Algeria rose 11% driven by grain sales.",
+   "category": "agri",
+   "sources": [
+    {
+     "title": "COLUMN: Brazil weather adds premium to soybean complex",
+     "publisher": "Enidnews.com",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMF93OWExVGdBMGhaVkVJakNTcU93R245cUZSNk8xT0pLVnNpczg3alhHR3F3SjlqVUVNaGZ4T3ROV2pkUVdVbEg3ak5DRXJtRXdoM2RqWjZ3WGJOSDVZdERuMWY1dHNEUm5WNEFOUmE2Qm9HQzBVYmxqZWZuLWozQ1B1VDRUNDFfRUtfWjlVWWdMMF9uX1d3dUlRXzNfWkNzSkZFNU9YNEFNMlJqTGpTZTdrREI2Z2l3YzhLeEZSWV9weDktdWpWam9pekFqTWt3WU1xSDhHdC1FME0?oc=5",
+     "published_at": "2026-12-26T11:30+00:00"
+    },
+    {
+     "title": "Brazil’s exports to Algeria up 11% on grain sales",
+     "publisher": "Agência de Notícias Brasil-Árabe - ANBA",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vV1hDQnRfSi1CSElyUi1WRktHWTkzUFNkcWZZcGs0WUVJRGU5TnhWUllwWFp5bEpwTlBWVzJFaE5WN0Fzc2x3VDNKV2NOQzI0cXN6MVZFQnI4el94TkpwemhXOVpHclpUdkZGMkF3dWRyaFpLM0JWdjgwQQ?oc=5",
+     "published_at": "2026-12-26T12:00+00:00"
+    }
+   ]
+  }
+ ]
+}
