@@ -1,0 +1,346 @@
+{
+ "generated_at": "2027-01-02T06:07:23+00:00",
+ "window_hours": 24,
+ "model": "claude-haiku-4-5-20251001",
+ "feeds": [
+  {
+   "id": "gcaptain",
+   "name": "gCaptain",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "id": "splash247",
+   "name": "Splash247",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "hellenicshipping",
+   "name": "Hellenic Shipping News",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "eia",
+   "name": "U.S. Energy Information Administration — Today in Energy",
+   "ok": false,
+   "error": "GET failed: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "rigzone",
+   "name": "Rigzone",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "id": "oilprice",
+   "name": "OilPrice.com",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "id": "lngprime",
+   "name": "LNG Prime",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "id": "mining",
+   "name": "MINING.COM",
+   "ok": true,
+   "items": 36
+  },
+  {
+   "id": "worldgrain",
+   "name": "World Grain",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "id": "gn-hormuz",
+   "name": "Google News — Hormuz and Gulf shipping",
+   "ok": true,
+   "items": 65
+  },
+  {
+   "id": "gn-oil",
+   "name": "Google News — oil market",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "id": "gn-sanctions",
+   "name": "Google News — energy sanctions",
+   "ok": true,
+   "items": 59
+  },
+  {
+   "id": "gn-redsea",
+   "name": "Google News — Red Sea and Suez",
+   "ok": true,
+   "items": 54
+  },
+  {
+   "id": "gn-lng",
+   "name": "Google News — gas and LNG",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "id": "gn-metals",
+   "name": "Google News — metals and iron ore",
+   "ok": true,
+   "items": 100
+  },
+  {
+   "id": "gn-grain",
+   "name": "Google News — grain and fertilizer",
+   "ok": true,
+   "items": 38
+  },
+  {
+   "id": "gn-freight",
+   "name": "Google News — freight markets",
+   "ok": true,
+   "items": 13
+  }
+ ],
+ "counts": {
+  "collected": 682,
+  "candidates": 90,
+  "items": 8,
+  "dropped": 0
+ },
+ "usage": {
+  "input_tokens": 5076,
+  "output_tokens": 928
+ },
+ "status": "ok",
+ "brief_generated_at": "2027-01-02T06:07:23+00:00",
+ "overview": {
+  "text": "Iran geopolitical tensions and US strikes dominate commodity markets, driving oil volatility and shipping disruptions across critical Middle East chokepoints.",
+  "sources": [
+   {
+    "title": "Global oil prices expected to surge after fresh US-Israeli strikes on Iran",
+    "publisher": "Newswire",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjdCN1AyanB0RUVUeDBHbzg4NWJMYWd5cDFGUS0wemNpLURYUWxQOEpXNUZHaWVqNFlBNmJ5Ri1ZSk8zb3YwWUtYTlFoM0xnSmd4bnRnUG1oVTYyVlNMRmZVT05wODZLV25HU0ZQUXFROVRMYjY0OHg5OWZHejhYUUpob1U2YzRCejdSNjNuelhvM09Ockp3RlM0UHZjeFJndGUxLUltQUZYOFVwMjlN?oc=5",
+    "published_at": "2027-01-02T05:47+00:00"
+   },
+   {
+    "title": "Oil prices expected to surge further after latest strikes on Iran",
+    "publisher": "The National",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ1BiT2FZY0tIek1UUnBrOWFlaHA1ajJHRXF0T0xQb2ltRWlRanBWMlZNVDFadzU4WXFSV1pXRl93NFdiNURGRXdvU1hMb05lRUlPN1I0di12LVZvb1RNNURIU0ZJUXJhU1BQNmVEQkR5N0R3b2xDc1lwR1Q1aW5LQXVyQ205WEplck1KcDAyREtJbmtyLVBsRUk3azlrWlRlQzBNbTFBSjlEQkZHWWlNOHowQW94Z1NBM21IbmRYZkR6dzQ?oc=5",
+    "published_at": "2027-01-02T05:21+00:00"
+   },
+   {
+    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "publisher": "KELO-AM",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXBRaWg1cHhWek8xQVZFTmgwWGoxa2lXcUEzVmpkdkhaM3lXaExfRDdnQWVxUVAzX0J3N3VidzdyaGdvZWdFdmphWjVRWEdRQVVTc3Y5WWVOTm5iM0pTQWNOM0g1OVBfQVZGRDlKSjkxR19Oa2VTY1Y4WjNQVGhVQUJvaHZwaHhNeEFWaHktdGl0dnA0U01n?oc=5",
+    "published_at": "2027-01-02T04:50+00:00"
+   },
+   {
+    "title": "Trump announces fresh massive US attack on Iran: What it means for global oil prices",
+    "publisher": "People Daily",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNmFzRkNYSnduWFJ4OC1RS1RvdTZLanhxVWhYaEYyUXFCNHdwc0pOYnNhX1lHc0IyMV81Q2V2RGpvZ1dBbU4wMDBzQWYwZkUtWmtIMUFZNXdDUVBkcmUyRk9MZ0QxU2NBQ041azY1UFgySS1GNi1VTHBxd1YtcUcxclI5MWdZOVRqR0xSVUZNRXA0R1YtbFdDc1lyelpxOFlqUlo3MU9fUmtnWGkxenMtVHN6VExmUENRTGh2Qg?oc=5",
+    "published_at": "2027-01-02T04:03+00:00"
+   }
+  ]
+ },
+ "items": [
+  {
+   "headline": "Oil tankers halt passage through Strait of Hormuz amid US-Iran tensions",
+   "summary": "Shipping traffic through Hormuz has collapsed to single digits as oil tankers avoid the strait following US strikes on Iran and Iranian military activities. Tanker operators report significant operational disruptions in the region.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "Oil Tankers Steer Clear of Hormuz Ahead of US Blockade",
+     "publisher": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNU9IeGx0OVc2ODAzSWhONFFRTE5BYUZyX0NFZERkWUcyem1pTTNnVTNIeTVVTENCYlcxT0lQaTZMR3RRb1M5SnlFZ2R3ZlB6dDlWUHBoeF92bWpQNlpSSkloVlRjY24tYzJnYmxjS0tGNGNZS2lqT1c4QzdZUl81TGZuc1N2aXkyWEdKZjRn?oc=5",
+     "published_at": "2027-01-01T14:09+00:00"
+    },
+    {
+     "title": "Iran’s Army Says Oil Tanker on Fire in the Strait of Hormuz",
+     "publisher": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGhGYXU5R3A3QURLVnFJel9QbEczUC1nS1ZVcGZjenRMaTROTWl1aHhJeG5ZdFFmYnhOZnFrMzBOV08tQWlFM0J2RGQtTDBqZEs2THhJQkFzUnJyT1B6VXJMeEZFVTVyanZxZm1KbGppSjJ1YWk3RHVrdVNPZFVKcjRpcTNGWmt0bGVtRkVCZ09jbzQ?oc=5",
+     "published_at": "2027-01-01T13:49+00:00"
+    },
+    {
+     "title": "Hormuz Shipping Traffic Falls to Single Digits, Data Shows",
+     "publisher": "EnergyNow",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlNPbDdnWmp0Qk10ajNvMHg2T1l2ZndCMUxmYWRhVVNTeWc5Sy1taHUxTDExUDdIUlhsUHpCNUxRekEyRGJUUEJ4dFh2WllfUjhRdUpZQlpJcENjQllSbGlpV04tdHNVMTJ2YTh4aHdLTU5Qdk9jMWp1cG9PSG9OMGhiQWptWm5Mc1hEWFFQazQ?oc=5",
+     "published_at": "2027-01-01T13:17+00:00"
+    },
+    {
+     "title": "Iran's Army, IRGC say 4 'violating' oil tankers caught fire in Hormuz Strait",
+     "publisher": "The Peninsula Qatar",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2ZmZE1mOVFLS3pqRWtObVlkWFdXRFFFTTVPb3ZBZjhheVcydmV1eUxVTkhQenlKM09KTUh4NHZlZHlVM0M5UXV3MXlVT3k1X1FDOFlUajV2S043TUdneHZST1h6RkpiSWhtN2hSYjZNXzlHVXBSS3FULU1nM2R2NDM3ZlpzNTlrZnEwZWZMSW8wNXg3Rm5XcGhIbnRibDJWb2FjZXM4cXd0WnFzSHUzMVFsU2RLTU1kejAwLQ?oc=5",
+     "published_at": "2027-01-01T12:18+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "EU bans Russian LNG imports as Moscow seeks alternative buyers",
+   "summary": "The EU fully implemented its ban on Russian LNG imports on January 1, severing energy links as Moscow redirects shipments eastward. Multiple contracts have lost exemptions under the latest sanctions wave.",
+   "category": "gas-lng",
+   "sources": [
+    {
+     "title": "EU Implements Ban on Russian LNG Imports in Latest Move to Cut Moscow's Energy Revenue",
+     "publisher": "Opinion Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2d5dndjc1ZqX0IyYWdzYlNCWWZDQk41Qm5FRjhIcks1aFM5aDZQVjIzTFREcUk3eDNNazRaYmtSRjYxM19hbzEydGltaVB4T0RFUVJ6bk1rNkI4U252SlFMQnpydVcyb2laZVUzNlVGMENhc2xNeEFmaVJRZFh3R29najBTam4zVzlwemI1NFBZU1c1UDJzVGVhMTRHemtjb3c5YVZESUstX0lQRG9ab3BtTWQxYmh2?oc=5",
+     "published_at": "2027-01-02T05:31+00:00"
+    },
+    {
+     "title": "UK tightens sanctions on Russian LNG as more contracts lose exemptions",
+     "publisher": "CEO Magazyn",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zYWthWUlNUjJpVGI0TWRXY2lxd2V5UjJxZGF5UDVtREpOZkVMWXRZVGlEcG13dWpfTW5nYm54QUFqNnBfOHV1WDVNWXZyZ3UxaTFvZVVXWk9UV2FpNHhjb3p3?oc=5",
+     "published_at": "2027-01-01T22:26+00:00"
+    },
+    {
+     "title": "Russian LNG Heads Away from Europe as Jan. 1 EU Ban Nears, Novak Says",
+     "publisher": "ClashReport",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOE9qcmVrUHBTeVpneGU3NUp1cmVGOHVVbUh2bHZzSEFEZzg2VmZuXzNxWFB0Zm5vOWN3X0Zzc1BVblc5dGh6UGJVd2RXOVhQTUowemo0UFFRN3lYWVJhTG80ZUJoc0JWRmVRZE85a21OWGlacUNPVUVkVll3RlExUkp5enlOak1LSS1NVFpVTE1mSzNUUzNOVFVUNDRDa3FYYTFOUTBVR19uSXNQc2ljNlJrY0Q4UQ?oc=5",
+     "published_at": "2027-01-01T18:33+00:00"
+    },
+    {
+     "title": "EU Fully Bans Russian LNG Imports: What Happens to Pipeline Gas?",
+     "publisher": "uatv.ua",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFhqWnBZazZUejRraVFpanVRLWIwVFR5aU9sZUNnYjRGbHdOQXlfdDUtYWJHSzNIU0pMS0FHTjNTWE5vY0JuZnU0M056aFpLLUh0TzlJUXB3bG53cXRKRlpHSUhac0hzaVJLdllRd2RjejFkZHo5SS1XTnhTa1pqRENDaTdQRDU0bnc?oc=5",
+     "published_at": "2027-01-01T16:06+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Hormuz crisis drives container shipping rates and freight costs higher",
+   "summary": "Disruptions at the Strait of Hormuz have sent global container shipping rates soaring and forced Asian refiners to use smaller tankers and purchase delivered crude. Shipping costs rose sharply as operators reroute away from the region.",
+   "category": "shipping",
+   "sources": [
+    {
+     "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
+     "publisher": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5",
+     "published_at": "2027-01-01T14:37+00:00"
+    },
+    {
+     "title": "Asian Refiners Use Smaller Tankers, Buy Delivered Crude as Freight Rates Soar",
+     "publisher": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3RFN01vM3ZQbVlKM0VOSlczXzZtc3ZRZVJVVC1ZSW5PblFMMk1hbExaVTQ3SGNTSDRsWVJpM19XamNHd0FQV0pKWWxzV0hLbVkzQWdvLVhSWmloOXNGNjdiLW5VODRsbVQzXzE0S0g0RGFwZFJIV25rVVgtQ2hwdXB5Qzd5b3B6dUM0S19YLUtGN0phY2oyV3B0VmZQQTcyTi1ISGNXWGE4bjg?oc=5",
+     "published_at": "2027-01-01T14:33+00:00"
+    },
+    {
+     "title": "LNG Buyers Turn to US as Hormuz Crisis Forces Supply Rethink",
+     "publisher": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalI0NGFDV044ZVVrVGN0aU1PX082ZThrSWdhUGhnZjlFbk9hVDV1M0d2aTdUNVMwYXVKdWZOTUJKOURPLU92SElsNGVrb0pMWjZyZ25XRFlnMF9rZk9HSEpOcVNZSm9jS3hJN2JBaXJmNDRRZk5WYmM0SDBCN1lvaFFGdHg2dVFScXVVWWUtV2tHdVNSMlE?oc=5",
+     "published_at": "2027-01-01T14:28+00:00"
+    },
+    {
+     "title": "The Middle East freight premium: A new reality for container shipping in 2027?",
+     "publisher": "Container News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pqamJfQWhJaGJhQmNjcU54dGpQUVprSUpjWVhDNDFsdHZVc3JqRjhFZnlDaEM4SWJCR18yUVlSMndLUUd1cTlIRzRxTjBnZnRmM09QV3gwcXlic2VEY3VLQ3NzaUNzOTI4alhERU1KMm9RbWxWQkl3QzBwZUJ3MGZDRk9SSmZ4anJFYm5GMU52YUFKa2hMbG1rUHY2a3MtRjJ4Z0RmWQ?oc=5",
+     "published_at": "2027-01-01T09:36+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Iran's military bans oil tanker stops in Persian Gulf and Gulf of Oman",
+   "summary": "Iran's IRGC announced restrictions on oil tanker operations in critical waterways, citing security concerns. The directive adds to operational chaos in the world's most vital energy transit corridor.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Iran's IRGC Bans Oil Tanker Stops in Persian Gulf and Gulf of Oman",
+     "publisher": "Ratopati",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2pFVzlUQjY1UjI3Rl82eWMyUnRZZ1RsbzI2em5VZUFBLXhpN19yYzVPVU83UHdCNGdIWmZOcXNtQTM1N2ZXd0Q2bzVyMU5oZ19QUUhtdzRkZUhscjQxc05DNXczTVFTTk1WSXZKTWlCc210cUVQVXVWNTJaT0xtSmh0bXo1QWZpUkt2TWRZZ3lJdjVLZG13ekFNTGlIWFpVVE1jTjlvMzdIenpQZ1BLV0ctN0lOb2Z3UlE?oc=5",
+     "published_at": "2027-01-02T05:49+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "US imposes 15% tariff on refined copper imports; prices surge",
+   "summary": "Trump administration's 15% tariff on refined copper imports took effect, sending copper prices higher as markets assess impact on global supply chains and manufacturing costs.",
+   "category": "metals",
+   "sources": [
+    {
+     "title": "Capstone Copper stock jumps 15% after U.S. copper tariff",
+     "publisher": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk5mSk5zSUVpeFNWS3NRZDBzM2lQRDhaOXlKOTJvaU8yb0hKQzNzM0Z5aVZ5N21vTHpveWprV25EZU5Vb040ZWpQbkhqNjRyeEUwejF2dFlsUkpINVRsT1VoWmg3cmxRWnBPU1BDc3hDRXA5bjBOQXBzTlVDVE9vcmJPRXlITks3ZHpiRnlSNzRfdEk4M3hDWDlLSXBJY2JNMkV0V21wakJtaDNTN21WTzJOSGo5ZGxFdGlncEJ0UFNWT3M?oc=5",
+     "published_at": "2027-01-01T19:26+00:00"
+    },
+    {
+     "title": "US imposes 15% tariff on refined copper imports",
+     "publisher": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tS1o5M2hLYjE0Ukl3a2hHMUZkbV9UVTJfbWZxdGhESFR0QkM4RnRzLUVyeE9zVkU0Ui13V1RaalB1SVBEbGc1VzBMNGxBS3lsQ3Vrdzlka3cyQzB2SDFTVWNMZURJUWdhNk1hLXlybmNnbFZTM3hLbE81MXA?oc=5",
+     "published_at": "2027-01-01T16:32+00:00"
+    },
+    {
+     "title": "Trump's 15% Refined Copper Tariff Takes Effect, Sending Prices Higher: 12 outlets compared",
+     "publisher": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzBKcGZ6NmxwS2JRV1YxMXI5bEpfWGR2dUFJcXlCQXFRYmQ5cDNEVFJ5RnZIcDhvVXZuM20xU2JBX1BvZm43dnNkZF9SMVhRYzNlZUt6X1NWZzhxcWc1Z3oyM1hMOGZ6X2twbHUydjVVc1BBUjFVQUUxaFFsbzREQ0VOX1BZeXNYcVd1UlNjaTJ0RUdpNFppUkVmLW1ZVHJmM0k0MDM4QUk4cF9udmhFUThMUWVVcEVWZ01RemdmMjdhNHRwdjBoeWdZcUZLa0EzazhuNktBOA?oc=5",
+     "published_at": "2027-01-01T08:35+00:00"
+    },
+    {
+     "title": "Trump unveils 15% tariff on copper imports",
+     "publisher": "Macau Business",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zMnQ3M3dDZTBIWHdFSVVNTFRmeVBheTZ6X21rSzI5cjN5QlRrc3RNNzJsRUdYQXd5SG1WazdYTXY1bDZwLWhpSkxNeS1sbjVHX3dKZ0tWT3ZYYS04aHlBa2h6QVVHaXhnM3FQVHdQaDVuNUQ5a2Yw?oc=5",
+     "published_at": "2027-01-01T06:47+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Qatar cuts India LNG supplies by one-third; force majeure renewed",
+   "summary": "Petronet LNG renewed force majeure declarations as Qatar reduced gas supplies to India by approximately one-third, disrupting Indian LNG import plans.",
+   "category": "gas-lng",
+   "sources": [
+    {
+     "title": "Petronet LNG renews force majeure as Qatar cuts India gas supplies by one-third",
+     "publisher": "https://internationalfinance.com/",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0RNcG5TUzlLWEZMZDBkcGxHRGo5ay12NzZaQml1T0tHWlFjTkV4MlVGb3poR3Joay1nWkRaRm16MWpBQjEyOE9vTmthLTVtTks0Z2R0elB2TE5sTmJjeDZ0VHFhQ2N2emZFVEVYWUhLRm1FbHVhaENuZHczX01fYnhvamlZX3YyakxlMG9QdWN1X1R1RGZzOThxWktNc1hydWkwVVJCbzZPVXlMVVZGeFZhcF9BbEZmZ0pSRw?oc=5",
+     "published_at": "2027-01-01T13:18+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Red Sea mine threat and tanker attacks escalate shipping risks",
+   "summary": "Saudi-led coalition reports discovery of 26 naval mines in the southern Red Sea; Yemen's Houthis reached a strategic island at the mouth of the vital shipping lane, intensifying threats to commercial traffic.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Saudi-led coalition reports finding 26 naval mines in southern Red Sea",
+     "publisher": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVdTNG0zN3VvbDdfaG1rdjRMUUVINml6Q2hJVmdIYzBoOVlpSENBVGRpR0dHWmFkX0pTdUdub05fQkdENWZPZ1E0VmJnd0NvMVhBMHRFNTB6LWxmbXQ5cENQYVZOa3hkdFBkb0dHNDhRbEdFWEc3dk9yTTdJcENRMy1qMzhYVWUwM2xQbWhBNDktV1lyb1ExWnNDdjM?oc=5",
+     "published_at": "2027-01-01T16:52+00:00"
+    },
+    {
+     "title": "Saudi Arabia Reports 26 Houthi Naval Mines in Red Sea",
+     "publisher": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aRjE4cEFvdHNRRjhnNWNVaEhHdHM4b2h1aE9SYl9CbXA3dHA5em92cU1aRThnNmFSVDRtel85ai1LcVRiNUdwU1cxZzhRWWo1ZE44TkRKdnUwWm0wc0E?oc=5",
+     "published_at": "2027-01-01T14:03+00:00"
+    },
+    {
+     "title": "Yemen’s Houthis Reach Strategic Island at Mouth of Vital Shipping Lane",
+     "publisher": "EnergyNow",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlVDSHp0WUxGb2otTUFhaENpWnB0WHl0NFlEMHZTaU5QbkJVUkdXZld4bEpSQmFxckNzcV9xTTVyREdLY1NsRmRDekxFM1psYklWRW1xZjNVYWtCZlFnczVhYnF5amZaTzVHTmtvX2RlcjlHQUtHT011WmpUTTZRTkIweS11Z3B1aUtfdGlrQW53S3BjTkJSS1JNa0F3ZDdi?oc=5",
+     "published_at": "2027-01-01T13:11+00:00"
+    },
+    {
+     "title": "Saudi-led coalition accuses Houthis of laying naval mines in Red Sea",
+     "publisher": "JNS",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0pwdVRfNlBqcndyblYyYzU4N05tMHl1VHNRRkFENlpnZ1dPamJqZ190aHIzUVFSc2JwaWN2RDNIdklXblUyc2lYZ0FlMkdMcktmZEhzOXN3V1JoQ0xWSFI1c3FwR1NJeTEyLXJyclB6anpIQUR0TDZiZzIxRmpfYlJXY09wYU93VlBPMzhwSEhTQlZFdnRSTkFKbXlCdE1w?oc=5",
+     "published_at": "2027-01-01T11:18+00:00"
+    }
+   ]
+  },
+  {
+   "headline": "Ethiopia warns Egypt over Red Sea access amid Middle East tensions",
+   "summary": "Ethiopia issued a fresh warning to Egypt regarding Red Sea access, signalling renewed regional tensions that could affect vital maritime chokepoints and energy shipments.",
+   "category": "geopolitics",
+   "sources": [
+    {
+     "title": "Ethiopia sends fresh warning to Egypt over Red Sea access",
+     "publisher": "People Daily",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFRlMkd5MUhYWHVPRmZNcDFPSnphX0ZXTDA2TlI4ZG1YOS04bmluOWx4YWQzUjAzcFc1aEJ0dHJFMUx1S0hHUl8xQV9HS0F5QUlOUGk5VjUxd19TSzdlM3ZMXzFYdjBNNVdBWDRoemhfZk5iUVJBLTQ0WFBUd0VyRDd0ZFBEdVBTb2E5OTlEb25CTll6?oc=5",
+     "published_at": "2027-01-02T05:32+00:00"
+    }
+   ]
+  }
+ ]
+}
